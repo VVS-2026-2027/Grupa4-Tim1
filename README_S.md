@@ -1,0 +1,170 @@
+# Izvještaj – Projektni zadatak II (Verifikacija i validacija softvera)
+
+* **Ime i prezime studenta:** Sendin Pašović
+* **Broj indeksa:** 19656
+* **Tim / Grupa:** Grupa4-Tim1
+* **Analizirana metoda:** `[TutorController.Dashboard()]` 
+
+
+> **Napomena za studente:** Popunjavajte isključivo polja označena u uglastim zagradama `[...]`. Držite se ograničenja broja rečenica - duži generički tekstovi se neće čitati niti bodovati. Svi dokazi (slike, logovi) moraju biti commitovani u repozitorij u folderu `/dodatak_izvjestaju/ime_studenta`.
+
+---
+
+## 0. Proširenje metode
+
+U slučaju da je kompleksnost odabrane metode manja od 7, potrebno je proširiti i obrazložiti na koji je način to urađeno. Metoda mora da se kompajlira. 
+
+## 1. McCabe metrika i kontrolni graf 
+
+**Početni Git commit hash (baseline):** `[fdbdd03]`
+
+### 1.1. Poređenje ručnog proračuna i IDE alata
+
+| Metrika | Ručni proračun | Rezultat IDE alata (Code Metrics) | Napomena / Razlika |
+| :--- | :---: | :---: | :--- |
+| **Ciklomatska kompleksnost ($V(G)$)** | `[12]` | `[18]` | `[ne znam]` |
+| **Broj linija koda (LOC)** | - | `[79]` | - |
+| **Indeks održavanja (MI)** | - | `[41]` | - |
+| **Dubina nasljeđivanja / Coupling** | - | `[32]` | - |
+
+### 1.2. Kontrolni graf i IDE Code Metrics
+* **Rukom nacrtan kontrolni graf (CFG):** 
+  ![](/dodatak_izvjestaju/Sendin_Pasovic/ciklKomp.jpg)
+* **Screenshot IDE Code Metrics alata:**
+  ![](/dodatak_izvjestaju/Sendin_Pasovic/scrCodeMetrics.png)
+* **Raspisane putanje u kontrolom grafu:** *(Iz nacrtanog kontrolnog grafa raspisati sve moguće putanje izvršenja koda na osnovu kojih će u nastavku biti kreirani testni slučajevi)* 
+ 1. Putanje prijave i verifikacije
+
+Putanja izvršenja | Očekivani rezultat
+--- | ---
+Početak -> korisnik ne postoji -> Redirect | Preusmjeravanje na Home
+Početak -> korisnik postoji -> nije tutor -> Redirect | Preusmjeravanje na Home
+Početak -> korisnik postoji -> tutor -> nije verifikovan -> View | Prikazuje se VerifikacijaNaCekanju
+Početak -> korisnik postoji -> tutor -> verifikovan -> nastavak | Nastavlja se učitavanje dashboarda
+
+ 2. Putanje kroz petlju termina
+
+Oznaka V predstavlja putanju: Početak -> korisnik postoji -> tutor -> verifikovan
+Oznaka F predstavlja izlazak iz petlje i nastavak obrade transakcija.
+
+Putanja izvršenja | Očekivani rezultat
+--- | ---
+V -> nema termina -> F | Lista detalja termina ostaje prazna
+V -> termin postoji -> ima ID predmeta -> predmet pronađen -> ID studenta postoji -> student pronađen -> dodaj detalje | Dodaju se naziv predmeta i ime studenta
+V -> termin postoji -> ima ID predmeta -> predmet pronađen -> ID studenta postoji -> student nije pronađen -> dodaj detalje | Naziv predmeta postoji, ime studenta je null
+V -> termin postoji -> ima ID predmeta -> predmet pronađen -> nema ID studenta -> dodaj detalje | Naziv predmeta postoji, ime studenta je null
+V -> termin postoji -> ima ID predmeta -> predmet nije pronađen -> ID studenta postoji -> student pronađen -> dodaj detalje | Naziv predmeta je null, ime studenta postoji
+V -> termin postoji -> ima ID predmeta -> predmet nije pronađen -> ID studenta postoji -> student nije pronađen -> dodaj detalje | Oba podatka su null
+V -> termin postoji -> ima ID predmeta -> predmet nije pronađen -> nema ID studenta -> dodaj detalje | Oba podatka su null
+V -> termin postoji -> nema ID predmeta -> ID studenta postoji -> student pronađen -> dodaj detalje | Naziv predmeta je null, ime studenta postoji
+V -> termin postoji -> nema ID predmeta -> ID studenta postoji -> student nije pronađen -> dodaj detalje | Oba podatka su null
+V -> termin postoji -> nema ID predmeta -> nema ID studenta -> dodaj detalje | Oba podatka su null
+
+Nakon dodavanja detalja program se vraća na provjeru postoji li sljedeći termin. Putanje se ponavljaju dok postoje termini.
+
+ 3. Putanje filtriranja transakcija
+
+Posmatramo uslove iz Where izraza za jednu transakciju.
+
+Putanja izvršenja | Očekivani rezultat
+--- | ---
+Transakcija -> tutor ID ne odgovara | Transakcija se izostavlja
+Transakcija -> tutor ID odgovara -> plaćanje nije uspješno | Transakcija se izostavlja
+Transakcija -> tutor ID odgovara -> plaćanje uspješno -> iznos nije veći od 0 | Transakcija se izostavlja
+Transakcija -> tutor ID odgovara -> plaćanje uspješno -> iznos veći od 0 -> godina ne odgovara | Transakcija se izostavlja
+Transakcija -> tutor ID odgovara -> plaćanje uspješno -> iznos veći od 0 -> godina odgovara | Transakcija ulazi u obračun zarade
+
+ 4. Putanje kroz provjeru null vrijednosti
+
+Putanja izvršenja | Očekivani rezultat
+--- | ---
+Cijena po satu postoji -> postavi cijenu | Koristi se postojeća cijena
+Cijena po satu je null -> postavi 0 | Cijena je 0
+Prosječna ocjena postoji -> postavi ocjenu | Koristi se postojeća ocjena
+Prosječna ocjena je null -> postavi 0 | Ocjena je 0
+Broj održanih časova postoji -> napravi model | Koristi se postojeći broj časova
+Broj održanih časova je null -> napravi model | Broj časova je 0
+
+5. Završna putanja
+
+Putanja izvršenja | Očekivani rezultat
+--- | ---
+V -> obradi termine -> filtriraj transakcije -> izračunaj mjesečnu zaradu -> izračunaj godišnju zaradu -> postavi ViewBag -> napravi model -> View | Prikazuje se Tutor Dashboard
+### 1.3. Diskusija kvaliteta koda
+ **Kratka analiza (maksimalno 3 rečenice):** `[Metoda `Dashboard()` ima ciklomatsku kompleksnost 18, što premašuje uobičajeni prag od 10 i znači da je za pokrivanje svih putanja izvršavanja potrebno najmanje 18 testnih slučajeva. Visoka spregnutost klasa (32) i indeks održivosti od 41 (znatno niži od npr. 85 kod konstruktora) pokazuju da metoda radi previše stvari odjednom: provjera uloge, dohvat termina, obračun zarade i popunjavanje modela. Zbog direktnih zavisnosti od `UserManager`, `ApplicationDbContext` i `DateTime.Now`, metodu je teško izolovano testirati i održavati.]`
+
+---
+
+## 2. White-box testiranje
+
+ **Git commit hash sa implementiranim testovima:** `[unijeti hash]`
+
+### 2.1. Primijenjene tehnike i pokrivenost (Code Coverage)
+
+| Tehnika testiranja | Primjenjiva? (Da/Ne) | Obrazloženje (ako nije primjenjiva) |Naziv unit test metoda u kodu |
+| :--- | :---: | :--- | :---: |
+| **Statement coverage** | `[Da/Ne]` | `[npr. /]` |  |
+| **Branch (Decision) coverage** | `[Da/Ne]` | `[npr. /]` |  |
+| **Condition coverage** | `[Da/Ne]` | `[npr. Nema složenih uslova ili primijenjeno]` | |
+| **MCDC coverage** | `[Da/Ne]` | `[npr. Nema složenih uslova ili primijenjeno]` | |
+| **Loop coverage** | `[Da/Ne]` | `[npr. Nema petlji]` | |
+| **Data flow coverage** | `[Da/Ne]` | `[npr. Nema složenih uslova ili primijenjeno]` | |
+| **Path coverage** | `[Da/Ne]` | `[npr. Beskonačan broj puteva zbog petlje]` |  |
+
+### 2.2. Dizajnirani testni slučajevi (Pregled)
+
+| ID testa | Naziv unit test metode u kodu | Ulazni parametri | Očekivani izlaz / ponašanje | Koju granu / putanju pokriva (čvorovi sa CFG-a) |
+| :--- | :--- | :--- | :--- | :--- |
+| **TC-01** | `NazivTesta_1` | `[ulaz]` | `[izlaz]` | `[npr. 1 -> 2 -> 4 -> 8]` |
+| **TC-02** | `NazivTesta_2` | `[ulaz]` | `[izlaz]` | `[npr. 1 -> 2 -> 3 -> 5 -> 8]` |
+| **TC-03** | `[...]` | `[...]` | `[...]` | `[...]` |
+
+### 2.3. Dokaz izvršavanja i pokrivenosti
+ **Screenshot Test Runner-a i Code Coverage alata:**
+  `(slika)`
+
+## 3. Code Tuning (Optimizacija performansi)
+
+ **Alat korišten za mjerenje:** `[npr. BenchmarkDotNet / Stopwatch (navesti broj iteracija)]`
+
+
+### 3.1. Pregled primijenjenih tehnika i rezultata mjerenja
+
+| Faza / Tehnika tuninga | Git Commit Hash | Opis izmjene (1 rečenica) | Vrijeme izvršavanja ($\mu s$ / $ms$) | Alocirana memorija (B / KB) | McCabe ($V(G)$) | Indeks održavanja (MI) |
+| :--- | :---: | :--- | :---: | :---: | :---: | :---: |
+| **0. Baseline (prije tuninga)** | `[hash]` | Početno stanje metode | `[vrijeme]` | `[memorija]` | `[broj]` | `[broj]` |
+| **1. [Naziv tehnike 1]** | `[hash]` | `[šta je urađeno]` | `[vrijeme]` | `[memorija]` | `[broj]` | `[broj]` |
+| **2. [Naziv tehnike 2]** | `[hash]` | `[šta je urađeno]` | `[vrijeme]` | `[memorija]` | `[broj]` | `[broj]` |
+| **3. [Naziv tehnike 3]** | `[hash]` | `[šta je urađeno]` | `[vrijeme]` | `[memorija]` | `[broj]` | `[broj]` |
+
+### 3.2. Diskusija (Performanse vs. Kvalitet koda)
+ **Git commit hash sa implementiranim promjenama:** `[unijeti hash]`
+ **Kratka analiza (maksimalno 4 rečenice):** `[Prokomentarisati utjecaj tuninga na brzinu/memoriju i objasniti zašto je došlo do promjene McCabe metrike i Indeksa održavanja.]`
+
+---
+
+## 4. Refaktoring
+
+ **Finalni Git commit hash (nakon refaktoringa):** `[unijeti hash]`
+
+### 4.1. Pregled refaktoring koraka po checklisti
+
+| Redni br. | Naziv refaktoring tehnike | Stavka iz checkliste (Predavanje 8-1) | Kratki opis promjene u kodu |
+| :---: | :--- | :--- | :--- |
+| **1.** | `[npr. Extract Method]` | `[npr. Stavka 4 - Preduga metoda]` | `[Izdvojen blok za validaciju u zasebnu metodu]` |
+| **2.** | `[npr. Replace Magic Number]` | `[npr. Stavka 12 - Magični brojevi]` | `[Uvedene konstante za koeficijente]` |
+| **3.** | `[...]` | `[...]` | `[...]` |
+
+### 4.2. Poređenje metrika (Poslije tuninga vs. Poslije refaktoringa)
+
+| Metrika (Code Metrics) | Poslije Code Tuninga (Faza 3) | Poslije Refaktoringa (Faza 4) | Promjena ($\Delta$) |
+| :--- | :---: | :---: | :---: |
+| **Ciklomatska kompleksnost ($V(G)$)** | `[broj]` | `[broj]` | `[npr. -4]` |
+| **Broj linija koda (LOC)** | `[broj]` | `[broj]` | `[npr. -12]` |
+| **Indeks održavanja (MI)** | `[broj]` | `[broj]` | `[npr. +15]` |
+
+ **Screenshot finalnog stanja Code Metrics alata:**
+  `(slika)`
+
+### 4.3. Zaključak o refaktoringu
+ **Kratka analiza (maksimalno 3 rečenice):** `[Kako je refaktoring utjecao na čitljivost i metrike?]`

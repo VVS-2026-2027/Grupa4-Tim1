@@ -1,0 +1,201 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="ebbec423-79f8-46e8-8ceb-ddbcbc633755" name="Sendi@LENOVOLOQ15IAX9 2026-12-21 15:21:27" runUser="LENOVOLOQ15IAX9\Sendi" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-21T15:21:27.8198753+01:00" queuing="2026-12-21T15:21:27.8198757+01:00" start="2026-12-21T15:21:22.0161190+01:00" finish="2026-12-21T15:21:28.4122192+01:00" />
+  <TestSettings name="default" id="3dc003e6-e45c-4659-b563-91f4b16086df">
+    <Deployment runDeploymentRoot="Sendi_LENOVOLOQ15IAX9_2026-12-21_15_21_27" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="10c141e0-6293-4a41-b352-47c3d17661b4" testId="20ce95e5-dc95-1056-fa4c-6b6ff93c6332" testName="Dashboard_JedanTermin_PopunjavaDetalje (999999,&quot;&quot;,null,null)" computerName="LENOVOLOQ15IAX9" duration="00:00:00.8728076" startTime="2026-12-21T15:21:27.0875597+01:00" endTime="2026-12-21T15:21:27.9756922+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="10c141e0-6293-4a41-b352-47c3d17661b4" />
+    <UnitTestResult executionId="373dfd21-bae4-497b-9132-28d2a8984ded" testId="0565890b-db2c-8dfe-11e0-eced8b6dfd67" testName="Dashboard_JedanTermin_PopunjavaDetalje (1,&quot;&quot;,&quot;Administracija računarskih mreža&quot;,null)" computerName="LENOVOLOQ15IAX9" duration="00:00:00.8727201" startTime="2026-12-21T15:21:27.0884994+01:00" endTime="2026-12-21T15:21:27.9756384+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="373dfd21-bae4-497b-9132-28d2a8984ded" />
+    <UnitTestResult executionId="ec711e4a-b73e-43c7-a549-6ba78cefd321" testId="5e46843b-3802-d5bb-49cd-1022bc76a262" testName="Dashboard_JedanTermin_PopunjavaDetalje (null,&quot;&quot;,null,null)" computerName="LENOVOLOQ15IAX9" duration="00:00:00.8727975" startTime="2026-12-21T15:21:27.0910279+01:00" endTime="2026-12-21T15:21:27.9757185+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ec711e4a-b73e-43c7-a549-6ba78cefd321" />
+    <UnitTestResult executionId="98cc1da1-2156-4583-ac22-7cfc3e499145" testId="93da48be-41ea-ae0b-612f-6192cbb29875" testName="Dashboard_FilterTransakcija_ProvjeravaSvakiUslov (True,True,True,False,0)" computerName="LENOVOLOQ15IAX9" duration="00:00:00.0182187" startTime="2026-12-21T15:21:27.9826503+01:00" endTime="2026-12-21T15:21:28.0012535+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="98cc1da1-2156-4583-ac22-7cfc3e499145" />
+    <UnitTestResult executionId="736ab607-8a7d-4dca-8656-55a2424e5cce" testId="dc5f3bfc-e421-5b45-3b47-e981781d41eb" testName="Dashboard_JedanTermin_PopunjavaDetalje (999999,&quot;nepostojeci&quot;,null,null)" computerName="LENOVOLOQ15IAX9" duration="00:00:00.8728541" startTime="2026-12-21T15:21:27.0890713+01:00" endTime="2026-12-21T15:21:27.9757501+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="736ab607-8a7d-4dca-8656-55a2424e5cce" />
+    <UnitTestResult executionId="804de3b0-c841-4803-bdfc-9bf47721210c" testId="287e422c-bef3-c3d8-96ea-ddfe159d5f2e" testName="Dashboard_NullableVrijednosti_PostavljaVrijednostiIliNulu (False,True,False)" computerName="LENOVOLOQ15IAX9" duration="00:00:00.0371618" startTime="2026-12-21T15:21:27.9862377+01:00" endTime="2026-12-21T15:21:28.0246737+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="804de3b0-c841-4803-bdfc-9bf47721210c" />
+    <UnitTestResult executionId="255c9dfa-4a82-4653-834b-1de6f9b20b5e" testId="9eeeb246-f46f-5f70-12c7-04d609508822" testName="Dashboard_ViseTermina_ObradjujeNajviseDeset" computerName="LENOVOLOQ15IAX9" duration="00:00:00.8766198" startTime="2026-12-21T15:21:27.0913121+01:00" endTime="2026-12-21T15:21:27.9790186+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="255c9dfa-4a82-4653-834b-1de6f9b20b5e" />
+    <UnitTestResult executionId="58553d56-9fab-4241-a2e2-2fe46cc09023" testId="f28079a3-aec2-ce7d-9760-27d3855648dd" testName="Dashboard_JedanTermin_PopunjavaDetalje (null,&quot;nepostojeci&quot;,null,null)" computerName="LENOVOLOQ15IAX9" duration="00:00:00.8728294" startTime="2026-12-21T15:21:27.0907793+01:00" endTime="2026-12-21T15:21:27.9757332+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="58553d56-9fab-4241-a2e2-2fe46cc09023" />
+    <UnitTestResult executionId="e5f7523a-8f19-47b9-94b3-9fbe613450c8" testId="898f78ec-cf68-2ead-4089-38430034846d" testName="Dashboard_JedanTermin_PopunjavaDetalje (1,&quot;student&quot;,&quot;Administracija računarskih mreža&quot;,&quot;Test Korisnik&quot;)" computerName="LENOVOLOQ15IAX9" duration="00:00:00.8728346" startTime="2026-12-21T15:21:27.0867002+01:00" endTime="2026-12-21T15:21:27.9757403+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e5f7523a-8f19-47b9-94b3-9fbe613450c8" />
+    <UnitTestResult executionId="2bf79377-65da-4731-898d-c9344abf0035" testId="61514c3c-5433-b5b3-e4f9-8077e480a7b7" testName="Dashboard_NullableVrijednosti_PostavljaVrijednostiIliNulu (True,False,True)" computerName="LENOVOLOQ15IAX9" duration="00:00:00.0378025" startTime="2026-12-21T15:21:27.9855826+01:00" endTime="2026-12-21T15:21:28.0236014+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2bf79377-65da-4731-898d-c9344abf0035" />
+    <UnitTestResult executionId="d42290a1-ed1d-46da-a5bc-f40c86d5dee5" testId="6c287f29-e7ff-0494-860e-e556e965457c" testName="Dashboard_JedanTermin_PopunjavaDetalje (null,&quot;student&quot;,null,&quot;Test Korisnik&quot;)" computerName="LENOVOLOQ15IAX9" duration="00:00:00.8726977" startTime="2026-12-21T15:21:27.0893289+01:00" endTime="2026-12-21T15:21:27.9756204+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d42290a1-ed1d-46da-a5bc-f40c86d5dee5" />
+    <UnitTestResult executionId="f42a7232-d37e-4984-914f-dd57331bb19e" testId="c9999444-979e-ff8c-db06-b500d413cec7" testName="Dashboard_JedanTermin_PopunjavaDetalje (1,&quot;nepostojeci&quot;,&quot;Administracija računarskih mreža&quot;,null)" computerName="LENOVOLOQ15IAX9" duration="00:00:00.8727354" startTime="2026-12-21T15:21:27.0879694+01:00" endTime="2026-12-21T15:21:27.9756486+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f42a7232-d37e-4984-914f-dd57331bb19e" />
+    <UnitTestResult executionId="1db80f8b-2648-4d32-8b37-26b83d10f14e" testId="3a4234aa-f314-7c84-0e8d-1a41dedba457" testName="Dashboard_FilterTermina_ProvjeravaObaUslova (True,False,0)" computerName="LENOVOLOQ15IAX9" duration="00:00:00.1693014" startTime="2026-12-21T15:21:27.8060800+01:00" endTime="2026-12-21T15:21:27.9756001+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1db80f8b-2648-4d32-8b37-26b83d10f14e" />
+    <UnitTestResult executionId="707c2a5e-0f50-402d-8ddd-5252628239c2" testId="4b68f459-cece-8d27-869b-7d1ca7da0bf9" testName="Dashboard_VerifikacijaNijeTrue_VracaCekanje (null)" computerName="LENOVOLOQ15IAX9" duration="00:00:00.6912386" startTime="2026-12-21T15:21:27.0882149+01:00" endTime="2026-12-21T15:21:27.7941395+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="707c2a5e-0f50-402d-8ddd-5252628239c2" />
+    <UnitTestResult executionId="08277e0b-457b-49ca-8fd7-4feca7cedad1" testId="b7d12b1b-1348-3a04-fa90-aaedb69bcbd3" testName="Dashboard_FilterTransakcija_ProvjeravaSvakiUslov (True,False,True,True,0)" computerName="LENOVOLOQ15IAX9" duration="00:00:00.0191331" startTime="2026-12-21T15:21:27.9810879+01:00" endTime="2026-12-21T15:21:28.0004549+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="08277e0b-457b-49ca-8fd7-4feca7cedad1" />
+    <UnitTestResult executionId="2f2321ae-c3b5-4171-8e5e-7c718cfc36b8" testId="71cfc96b-00cc-c29e-7c77-616aca24e90b" testName="Dashboard_NemaKorisnika_VracaHome" computerName="LENOVOLOQ15IAX9" duration="00:00:00.6055688" startTime="2026-12-21T15:21:27.0859494+01:00" endTime="2026-12-21T15:21:27.7106159+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2f2321ae-c3b5-4171-8e5e-7c718cfc36b8" />
+    <UnitTestResult executionId="1d30824d-11d9-4233-8d7b-d2f574df0250" testId="0621d1a1-51ac-f04a-7790-fb83f6c1145e" testName="Dashboard_FilterTermina_ProvjeravaObaUslova (False,True,0)" computerName="LENOVOLOQ15IAX9" duration="00:00:00.1856644" startTime="2026-12-21T15:21:27.7897522+01:00" endTime="2026-12-21T15:21:27.9756718+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1d30824d-11d9-4233-8d7b-d2f574df0250" />
+    <UnitTestResult executionId="ead8c4b8-ff98-4ca9-9f15-30b994aa9af2" testId="bd611e02-9f8c-dc4c-8150-1ad6553de4a6" testName="Dashboard_NullableVrijednosti_PostavljaVrijednostiIliNulu (True,True,True)" computerName="LENOVOLOQ15IAX9" duration="00:00:00.0188766" startTime="2026-12-21T15:21:27.9834587+01:00" endTime="2026-12-21T15:21:28.0024696+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ead8c4b8-ff98-4ca9-9f15-30b994aa9af2" />
+    <UnitTestResult executionId="899a7201-2f66-48e9-8a28-db3deed53eb7" testId="2ee5e05f-099c-f1b7-df98-49ca973287ca" testName="Dashboard_VerifikacijaNijeTrue_VracaCekanje (False)" computerName="LENOVOLOQ15IAX9" duration="00:00:00.6912461" startTime="2026-12-21T15:21:27.0873438+01:00" endTime="2026-12-21T15:21:27.7941447+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="899a7201-2f66-48e9-8a28-db3deed53eb7" />
+    <UnitTestResult executionId="f9c391b2-f120-4d64-9286-449b93794491" testId="8cc4e148-079e-e5d3-8058-a538db3e47a5" testName="Dashboard_ViseUplata_ObracunavaMjesecnuIGodisnjuZaradu" computerName="LENOVOLOQ15IAX9" duration="00:00:00.0075269" startTime="2026-12-21T15:21:27.9796828+01:00" endTime="2026-12-21T15:21:27.9873070+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f9c391b2-f120-4d64-9286-449b93794491" />
+    <UnitTestResult executionId="44cc2ec5-28e5-4f8f-b2bc-0a39b78630b9" testId="8b7a5987-97f4-7463-7160-b45887e50d25" testName="Dashboard_BezTerminaITransakcija_VracaNulteIznose" computerName="LENOVOLOQ15IAX9" duration="00:00:00.8852349" startTime="2026-12-21T15:21:27.0864149+01:00" endTime="2026-12-21T15:21:27.9876230+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="44cc2ec5-28e5-4f8f-b2bc-0a39b78630b9" />
+    <UnitTestResult executionId="2b4f1bac-05b3-4440-b140-6fcad93a0c7a" testId="2d8d1320-250c-d64f-3069-b83ca4f9f4ad" testName="Dashboard_NullableVrijednosti_PostavljaVrijednostiIliNulu (False,False,False)" computerName="LENOVOLOQ15IAX9" duration="00:00:00.0386470" startTime="2026-12-21T15:21:27.9847476+01:00" endTime="2026-12-21T15:21:28.0236148+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2b4f1bac-05b3-4440-b140-6fcad93a0c7a" />
+    <UnitTestResult executionId="469f266e-8f98-4500-abfd-58b212df0514" testId="50ec9288-fa63-5885-1372-adf20757c233" testName="Dashboard_JedanTermin_PopunjavaDetalje (999999,&quot;student&quot;,null,&quot;Test Korisnik&quot;)" computerName="LENOVOLOQ15IAX9" duration="00:00:00.8727370" startTime="2026-12-21T15:21:27.0887985+01:00" endTime="2026-12-21T15:21:27.9756640+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="469f266e-8f98-4500-abfd-58b212df0514" />
+    <UnitTestResult executionId="ea2cef6f-fe7e-4425-9df1-41b67b0e9e22" testId="69bc44e6-5e0e-cbe3-aaf7-6345c0d14e82" testName="Dashboard_FilterTransakcija_ProvjeravaSvakiUslov (True,True,True,True,25)" computerName="LENOVOLOQ15IAX9" duration="00:00:00.1765736" startTime="2026-12-21T15:21:27.8066982+01:00" endTime="2026-12-21T15:21:27.9836166+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ea2cef6f-fe7e-4425-9df1-41b67b0e9e22" />
+    <UnitTestResult executionId="21e0433f-65db-47b6-8f86-eb06db40203d" testId="a87d5315-e9bb-d616-212b-59b7fda221ca" testName="Dashboard_Student_VracaHome" computerName="LENOVOLOQ15IAX9" duration="00:00:00.6856487" startTime="2026-12-21T15:21:27.0877462+01:00" endTime="2026-12-21T15:21:27.7880776+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="21e0433f-65db-47b6-8f86-eb06db40203d" />
+    <UnitTestResult executionId="55ded48b-1fa1-4bc7-b504-85ae6327bc7f" testId="5a92d20f-0bab-11f7-82af-31823f8e9dcd" testName="Dashboard_FilterTransakcija_ProvjeravaSvakiUslov (True,True,False,True,0)" computerName="LENOVOLOQ15IAX9" duration="00:00:00.0058162" startTime="2026-12-21T15:21:27.9775500+01:00" endTime="2026-12-21T15:21:27.9836354+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="55ded48b-1fa1-4bc7-b504-85ae6327bc7f" />
+    <UnitTestResult executionId="3295fa95-af09-4181-a21f-e57a5017ee11" testId="b18d5daf-7e5a-649f-f10f-ee81f13de139" testName="Dashboard_FilterTermina_ProvjeravaObaUslova (True,True,1)" computerName="LENOVOLOQ15IAX9" duration="00:00:00.2526232" startTime="2026-12-21T15:21:27.7226593+01:00" endTime="2026-12-21T15:21:27.9756182+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3295fa95-af09-4181-a21f-e57a5017ee11" />
+    <UnitTestResult executionId="6da1dd23-3ca5-4f0c-b7d3-0b308252e5fd" testId="d1278959-5865-ecbf-38c1-73c0c1ed30f9" testName="Dashboard_FilterTransakcija_ProvjeravaSvakiUslov (False,True,True,True,0)" computerName="LENOVOLOQ15IAX9" duration="00:00:00.0171738" startTime="2026-12-21T15:21:27.9803982+01:00" endTime="2026-12-21T15:21:27.9978212+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6da1dd23-3ca5-4f0c-b7d3-0b308252e5fd" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="Dashboard_JedanTermin_PopunjavaDetalje (1,&quot;nepostojeci&quot;,&quot;Administracija računarskih mreža&quot;,null)" storage="c:\users\sendi\desktop\vvs\vvs-projekat\earn&amp;learn\earn_learn.tests\bin\debug\net10.0\earn_learn.tests.dll" id="c9999444-979e-ff8c-db06-b500d413cec7">
+      <Execution id="f42a7232-d37e-4984-914f-dd57331bb19e" />
+      <TestMethod codeBase="C:\Users\Sendi\Desktop\VVS\vvs-projekat\Earn&amp;Learn\Earn_Learn.Tests\bin\Debug\net10.0\Earn_Learn.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Task21Tests.Controllers.DashboardWhiteBoxTests" name="Dashboard_JedanTermin_PopunjavaDetalje" />
+    </UnitTest>
+    <UnitTest name="Dashboard_FilterTermina_ProvjeravaObaUslova (True,False,0)" storage="c:\users\sendi\desktop\vvs\vvs-projekat\earn&amp;learn\earn_learn.tests\bin\debug\net10.0\earn_learn.tests.dll" id="3a4234aa-f314-7c84-0e8d-1a41dedba457">
+      <Execution id="1db80f8b-2648-4d32-8b37-26b83d10f14e" />
+      <TestMethod codeBase="C:\Users\Sendi\Desktop\VVS\vvs-projekat\Earn&amp;Learn\Earn_Learn.Tests\bin\Debug\net10.0\Earn_Learn.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Task21Tests.Controllers.DashboardWhiteBoxTests" name="Dashboard_FilterTermina_ProvjeravaObaUslova" />
+    </UnitTest>
+    <UnitTest name="Dashboard_FilterTransakcija_ProvjeravaSvakiUslov (True,True,False,True,0)" storage="c:\users\sendi\desktop\vvs\vvs-projekat\earn&amp;learn\earn_learn.tests\bin\debug\net10.0\earn_learn.tests.dll" id="5a92d20f-0bab-11f7-82af-31823f8e9dcd">
+      <Execution id="55ded48b-1fa1-4bc7-b504-85ae6327bc7f" />
+      <TestMethod codeBase="C:\Users\Sendi\Desktop\VVS\vvs-projekat\Earn&amp;Learn\Earn_Learn.Tests\bin\Debug\net10.0\Earn_Learn.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Task21Tests.Controllers.DashboardWhiteBoxTests" name="Dashboard_FilterTransakcija_ProvjeravaSvakiUslov" />
+    </UnitTest>
+    <UnitTest name="Dashboard_JedanTermin_PopunjavaDetalje (null,&quot;student&quot;,null,&quot;Test Korisnik&quot;)" storage="c:\users\sendi\desktop\vvs\vvs-projekat\earn&amp;learn\earn_learn.tests\bin\debug\net10.0\earn_learn.tests.dll" id="6c287f29-e7ff-0494-860e-e556e965457c">
+      <Execution id="d42290a1-ed1d-46da-a5bc-f40c86d5dee5" />
+      <TestMethod codeBase="C:\Users\Sendi\Desktop\VVS\vvs-projekat\Earn&amp;Learn\Earn_Learn.Tests\bin\Debug\net10.0\Earn_Learn.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Task21Tests.Controllers.DashboardWhiteBoxTests" name="Dashboard_JedanTermin_PopunjavaDetalje" />
+    </UnitTest>
+    <UnitTest name="Dashboard_FilterTermina_ProvjeravaObaUslova (False,True,0)" storage="c:\users\sendi\desktop\vvs\vvs-projekat\earn&amp;learn\earn_learn.tests\bin\debug\net10.0\earn_learn.tests.dll" id="0621d1a1-51ac-f04a-7790-fb83f6c1145e">
+      <Execution id="1d30824d-11d9-4233-8d7b-d2f574df0250" />
+      <TestMethod codeBase="C:\Users\Sendi\Desktop\VVS\vvs-projekat\Earn&amp;Learn\Earn_Learn.Tests\bin\Debug\net10.0\Earn_Learn.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Task21Tests.Controllers.DashboardWhiteBoxTests" name="Dashboard_FilterTermina_ProvjeravaObaUslova" />
+    </UnitTest>
+    <UnitTest name="Dashboard_JedanTermin_PopunjavaDetalje (null,&quot;nepostojeci&quot;,null,null)" storage="c:\users\sendi\desktop\vvs\vvs-projekat\earn&amp;learn\earn_learn.tests\bin\debug\net10.0\earn_learn.tests.dll" id="f28079a3-aec2-ce7d-9760-27d3855648dd">
+      <Execution id="58553d56-9fab-4241-a2e2-2fe46cc09023" />
+      <TestMethod codeBase="C:\Users\Sendi\Desktop\VVS\vvs-projekat\Earn&amp;Learn\Earn_Learn.Tests\bin\Debug\net10.0\Earn_Learn.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Task21Tests.Controllers.DashboardWhiteBoxTests" name="Dashboard_JedanTermin_PopunjavaDetalje" />
+    </UnitTest>
+    <UnitTest name="Dashboard_JedanTermin_PopunjavaDetalje (1,&quot;&quot;,&quot;Administracija računarskih mreža&quot;,null)" storage="c:\users\sendi\desktop\vvs\vvs-projekat\earn&amp;learn\earn_learn.tests\bin\debug\net10.0\earn_learn.tests.dll" id="0565890b-db2c-8dfe-11e0-eced8b6dfd67">
+      <Execution id="373dfd21-bae4-497b-9132-28d2a8984ded" />
+      <TestMethod codeBase="C:\Users\Sendi\Desktop\VVS\vvs-projekat\Earn&amp;Learn\Earn_Learn.Tests\bin\Debug\net10.0\Earn_Learn.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Task21Tests.Controllers.DashboardWhiteBoxTests" name="Dashboard_JedanTermin_PopunjavaDetalje" />
+    </UnitTest>
+    <UnitTest name="Dashboard_NullableVrijednosti_PostavljaVrijednostiIliNulu (False,False,False)" storage="c:\users\sendi\desktop\vvs\vvs-projekat\earn&amp;learn\earn_learn.tests\bin\debug\net10.0\earn_learn.tests.dll" id="2d8d1320-250c-d64f-3069-b83ca4f9f4ad">
+      <Execution id="2b4f1bac-05b3-4440-b140-6fcad93a0c7a" />
+      <TestMethod codeBase="C:\Users\Sendi\Desktop\VVS\vvs-projekat\Earn&amp;Learn\Earn_Learn.Tests\bin\Debug\net10.0\Earn_Learn.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Task21Tests.Controllers.DashboardWhiteBoxTests" name="Dashboard_NullableVrijednosti_PostavljaVrijednostiIliNulu" />
+    </UnitTest>
+    <UnitTest name="Dashboard_VerifikacijaNijeTrue_VracaCekanje (False)" storage="c:\users\sendi\desktop\vvs\vvs-projekat\earn&amp;learn\earn_learn.tests\bin\debug\net10.0\earn_learn.tests.dll" id="2ee5e05f-099c-f1b7-df98-49ca973287ca">
+      <Execution id="899a7201-2f66-48e9-8a28-db3deed53eb7" />
+      <TestMethod codeBase="C:\Users\Sendi\Desktop\VVS\vvs-projekat\Earn&amp;Learn\Earn_Learn.Tests\bin\Debug\net10.0\Earn_Learn.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Task21Tests.Controllers.DashboardWhiteBoxTests" name="Dashboard_VerifikacijaNijeTrue_VracaCekanje" />
+    </UnitTest>
+    <UnitTest name="Dashboard_NullableVrijednosti_PostavljaVrijednostiIliNulu (False,True,False)" storage="c:\users\sendi\desktop\vvs\vvs-projekat\earn&amp;learn\earn_learn.tests\bin\debug\net10.0\earn_learn.tests.dll" id="287e422c-bef3-c3d8-96ea-ddfe159d5f2e">
+      <Execution id="804de3b0-c841-4803-bdfc-9bf47721210c" />
+      <TestMethod codeBase="C:\Users\Sendi\Desktop\VVS\vvs-projekat\Earn&amp;Learn\Earn_Learn.Tests\bin\Debug\net10.0\Earn_Learn.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Task21Tests.Controllers.DashboardWhiteBoxTests" name="Dashboard_NullableVrijednosti_PostavljaVrijednostiIliNulu" />
+    </UnitTest>
+    <UnitTest name="Dashboard_NullableVrijednosti_PostavljaVrijednostiIliNulu (True,True,True)" storage="c:\users\sendi\desktop\vvs\vvs-projekat\earn&amp;learn\earn_learn.tests\bin\debug\net10.0\earn_learn.tests.dll" id="bd611e02-9f8c-dc4c-8150-1ad6553de4a6">
+      <Execution id="ead8c4b8-ff98-4ca9-9f15-30b994aa9af2" />
+      <TestMethod codeBase="C:\Users\Sendi\Desktop\VVS\vvs-projekat\Earn&amp;Learn\Earn_Learn.Tests\bin\Debug\net10.0\Earn_Learn.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Task21Tests.Controllers.DashboardWhiteBoxTests" name="Dashboard_NullableVrijednosti_PostavljaVrijednostiIliNulu" />
+    </UnitTest>
+    <UnitTest name="Dashboard_JedanTermin_PopunjavaDetalje (999999,&quot;student&quot;,null,&quot;Test Korisnik&quot;)" storage="c:\users\sendi\desktop\vvs\vvs-projekat\earn&amp;learn\earn_learn.tests\bin\debug\net10.0\earn_learn.tests.dll" id="50ec9288-fa63-5885-1372-adf20757c233">
+      <Execution id="469f266e-8f98-4500-abfd-58b212df0514" />
+      <TestMethod codeBase="C:\Users\Sendi\Desktop\VVS\vvs-projekat\Earn&amp;Learn\Earn_Learn.Tests\bin\Debug\net10.0\Earn_Learn.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Task21Tests.Controllers.DashboardWhiteBoxTests" name="Dashboard_JedanTermin_PopunjavaDetalje" />
+    </UnitTest>
+    <UnitTest name="Dashboard_FilterTransakcija_ProvjeravaSvakiUslov (True,True,True,True,25)" storage="c:\users\sendi\desktop\vvs\vvs-projekat\earn&amp;learn\earn_learn.tests\bin\debug\net10.0\earn_learn.tests.dll" id="69bc44e6-5e0e-cbe3-aaf7-6345c0d14e82">
+      <Execution id="ea2cef6f-fe7e-4425-9df1-41b67b0e9e22" />
+      <TestMethod codeBase="C:\Users\Sendi\Desktop\VVS\vvs-projekat\Earn&amp;Learn\Earn_Learn.Tests\bin\Debug\net10.0\Earn_Learn.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Task21Tests.Controllers.DashboardWhiteBoxTests" name="Dashboard_FilterTransakcija_ProvjeravaSvakiUslov" />
+    </UnitTest>
+    <UnitTest name="Dashboard_ViseTermina_ObradjujeNajviseDeset" storage="c:\users\sendi\desktop\vvs\vvs-projekat\earn&amp;learn\earn_learn.tests\bin\debug\net10.0\earn_learn.tests.dll" id="9eeeb246-f46f-5f70-12c7-04d609508822">
+      <Execution id="255c9dfa-4a82-4653-834b-1de6f9b20b5e" />
+      <TestMethod codeBase="C:\Users\Sendi\Desktop\VVS\vvs-projekat\Earn&amp;Learn\Earn_Learn.Tests\bin\Debug\net10.0\Earn_Learn.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Task21Tests.Controllers.DashboardWhiteBoxTests" name="Dashboard_ViseTermina_ObradjujeNajviseDeset" />
+    </UnitTest>
+    <UnitTest name="Dashboard_BezTerminaITransakcija_VracaNulteIznose" storage="c:\users\sendi\desktop\vvs\vvs-projekat\earn&amp;learn\earn_learn.tests\bin\debug\net10.0\earn_learn.tests.dll" id="8b7a5987-97f4-7463-7160-b45887e50d25">
+      <Execution id="44cc2ec5-28e5-4f8f-b2bc-0a39b78630b9" />
+      <TestMethod codeBase="C:\Users\Sendi\Desktop\VVS\vvs-projekat\Earn&amp;Learn\Earn_Learn.Tests\bin\Debug\net10.0\Earn_Learn.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Task21Tests.Controllers.DashboardWhiteBoxTests" name="Dashboard_BezTerminaITransakcija_VracaNulteIznose" />
+    </UnitTest>
+    <UnitTest name="Dashboard_NemaKorisnika_VracaHome" storage="c:\users\sendi\desktop\vvs\vvs-projekat\earn&amp;learn\earn_learn.tests\bin\debug\net10.0\earn_learn.tests.dll" id="71cfc96b-00cc-c29e-7c77-616aca24e90b">
+      <Execution id="2f2321ae-c3b5-4171-8e5e-7c718cfc36b8" />
+      <TestMethod codeBase="C:\Users\Sendi\Desktop\VVS\vvs-projekat\Earn&amp;Learn\Earn_Learn.Tests\bin\Debug\net10.0\Earn_Learn.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Task21Tests.Controllers.DashboardWhiteBoxTests" name="Dashboard_NemaKorisnika_VracaHome" />
+    </UnitTest>
+    <UnitTest name="Dashboard_FilterTransakcija_ProvjeravaSvakiUslov (True,True,True,False,0)" storage="c:\users\sendi\desktop\vvs\vvs-projekat\earn&amp;learn\earn_learn.tests\bin\debug\net10.0\earn_learn.tests.dll" id="93da48be-41ea-ae0b-612f-6192cbb29875">
+      <Execution id="98cc1da1-2156-4583-ac22-7cfc3e499145" />
+      <TestMethod codeBase="C:\Users\Sendi\Desktop\VVS\vvs-projekat\Earn&amp;Learn\Earn_Learn.Tests\bin\Debug\net10.0\Earn_Learn.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Task21Tests.Controllers.DashboardWhiteBoxTests" name="Dashboard_FilterTransakcija_ProvjeravaSvakiUslov" />
+    </UnitTest>
+    <UnitTest name="Dashboard_FilterTransakcija_ProvjeravaSvakiUslov (True,False,True,True,0)" storage="c:\users\sendi\desktop\vvs\vvs-projekat\earn&amp;learn\earn_learn.tests\bin\debug\net10.0\earn_learn.tests.dll" id="b7d12b1b-1348-3a04-fa90-aaedb69bcbd3">
+      <Execution id="08277e0b-457b-49ca-8fd7-4feca7cedad1" />
+      <TestMethod codeBase="C:\Users\Sendi\Desktop\VVS\vvs-projekat\Earn&amp;Learn\Earn_Learn.Tests\bin\Debug\net10.0\Earn_Learn.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Task21Tests.Controllers.DashboardWhiteBoxTests" name="Dashboard_FilterTransakcija_ProvjeravaSvakiUslov" />
+    </UnitTest>
+    <UnitTest name="Dashboard_ViseUplata_ObracunavaMjesecnuIGodisnjuZaradu" storage="c:\users\sendi\desktop\vvs\vvs-projekat\earn&amp;learn\earn_learn.tests\bin\debug\net10.0\earn_learn.tests.dll" id="8cc4e148-079e-e5d3-8058-a538db3e47a5">
+      <Execution id="f9c391b2-f120-4d64-9286-449b93794491" />
+      <TestMethod codeBase="C:\Users\Sendi\Desktop\VVS\vvs-projekat\Earn&amp;Learn\Earn_Learn.Tests\bin\Debug\net10.0\Earn_Learn.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Task21Tests.Controllers.DashboardWhiteBoxTests" name="Dashboard_ViseUplata_ObracunavaMjesecnuIGodisnjuZaradu" />
+    </UnitTest>
+    <UnitTest name="Dashboard_FilterTransakcija_ProvjeravaSvakiUslov (False,True,True,True,0)" storage="c:\users\sendi\desktop\vvs\vvs-projekat\earn&amp;learn\earn_learn.tests\bin\debug\net10.0\earn_learn.tests.dll" id="d1278959-5865-ecbf-38c1-73c0c1ed30f9">
+      <Execution id="6da1dd23-3ca5-4f0c-b7d3-0b308252e5fd" />
+      <TestMethod codeBase="C:\Users\Sendi\Desktop\VVS\vvs-projekat\Earn&amp;Learn\Earn_Learn.Tests\bin\Debug\net10.0\Earn_Learn.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Task21Tests.Controllers.DashboardWhiteBoxTests" name="Dashboard_FilterTransakcija_ProvjeravaSvakiUslov" />
+    </UnitTest>
+    <UnitTest name="Dashboard_NullableVrijednosti_PostavljaVrijednostiIliNulu (True,False,True)" storage="c:\users\sendi\desktop\vvs\vvs-projekat\earn&amp;learn\earn_learn.tests\bin\debug\net10.0\earn_learn.tests.dll" id="61514c3c-5433-b5b3-e4f9-8077e480a7b7">
+      <Execution id="2bf79377-65da-4731-898d-c9344abf0035" />
+      <TestMethod codeBase="C:\Users\Sendi\Desktop\VVS\vvs-projekat\Earn&amp;Learn\Earn_Learn.Tests\bin\Debug\net10.0\Earn_Learn.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Task21Tests.Controllers.DashboardWhiteBoxTests" name="Dashboard_NullableVrijednosti_PostavljaVrijednostiIliNulu" />
+    </UnitTest>
+    <UnitTest name="Dashboard_VerifikacijaNijeTrue_VracaCekanje (null)" storage="c:\users\sendi\desktop\vvs\vvs-projekat\earn&amp;learn\earn_learn.tests\bin\debug\net10.0\earn_learn.tests.dll" id="4b68f459-cece-8d27-869b-7d1ca7da0bf9">
+      <Execution id="707c2a5e-0f50-402d-8ddd-5252628239c2" />
+      <TestMethod codeBase="C:\Users\Sendi\Desktop\VVS\vvs-projekat\Earn&amp;Learn\Earn_Learn.Tests\bin\Debug\net10.0\Earn_Learn.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Task21Tests.Controllers.DashboardWhiteBoxTests" name="Dashboard_VerifikacijaNijeTrue_VracaCekanje" />
+    </UnitTest>
+    <UnitTest name="Dashboard_JedanTermin_PopunjavaDetalje (999999,&quot;&quot;,null,null)" storage="c:\users\sendi\desktop\vvs\vvs-projekat\earn&amp;learn\earn_learn.tests\bin\debug\net10.0\earn_learn.tests.dll" id="20ce95e5-dc95-1056-fa4c-6b6ff93c6332">
+      <Execution id="10c141e0-6293-4a41-b352-47c3d17661b4" />
+      <TestMethod codeBase="C:\Users\Sendi\Desktop\VVS\vvs-projekat\Earn&amp;Learn\Earn_Learn.Tests\bin\Debug\net10.0\Earn_Learn.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Task21Tests.Controllers.DashboardWhiteBoxTests" name="Dashboard_JedanTermin_PopunjavaDetalje" />
+    </UnitTest>
+    <UnitTest name="Dashboard_JedanTermin_PopunjavaDetalje (1,&quot;student&quot;,&quot;Administracija računarskih mreža&quot;,&quot;Test Korisnik&quot;)" storage="c:\users\sendi\desktop\vvs\vvs-projekat\earn&amp;learn\earn_learn.tests\bin\debug\net10.0\earn_learn.tests.dll" id="898f78ec-cf68-2ead-4089-38430034846d">
+      <Execution id="e5f7523a-8f19-47b9-94b3-9fbe613450c8" />
+      <TestMethod codeBase="C:\Users\Sendi\Desktop\VVS\vvs-projekat\Earn&amp;Learn\Earn_Learn.Tests\bin\Debug\net10.0\Earn_Learn.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Task21Tests.Controllers.DashboardWhiteBoxTests" name="Dashboard_JedanTermin_PopunjavaDetalje" />
+    </UnitTest>
+    <UnitTest name="Dashboard_Student_VracaHome" storage="c:\users\sendi\desktop\vvs\vvs-projekat\earn&amp;learn\earn_learn.tests\bin\debug\net10.0\earn_learn.tests.dll" id="a87d5315-e9bb-d616-212b-59b7fda221ca">
+      <Execution id="21e0433f-65db-47b6-8f86-eb06db40203d" />
+      <TestMethod codeBase="C:\Users\Sendi\Desktop\VVS\vvs-projekat\Earn&amp;Learn\Earn_Learn.Tests\bin\Debug\net10.0\Earn_Learn.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Task21Tests.Controllers.DashboardWhiteBoxTests" name="Dashboard_Student_VracaHome" />
+    </UnitTest>
+    <UnitTest name="Dashboard_JedanTermin_PopunjavaDetalje (null,&quot;&quot;,null,null)" storage="c:\users\sendi\desktop\vvs\vvs-projekat\earn&amp;learn\earn_learn.tests\bin\debug\net10.0\earn_learn.tests.dll" id="5e46843b-3802-d5bb-49cd-1022bc76a262">
+      <Execution id="ec711e4a-b73e-43c7-a549-6ba78cefd321" />
+      <TestMethod codeBase="C:\Users\Sendi\Desktop\VVS\vvs-projekat\Earn&amp;Learn\Earn_Learn.Tests\bin\Debug\net10.0\Earn_Learn.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Task21Tests.Controllers.DashboardWhiteBoxTests" name="Dashboard_JedanTermin_PopunjavaDetalje" />
+    </UnitTest>
+    <UnitTest name="Dashboard_FilterTermina_ProvjeravaObaUslova (True,True,1)" storage="c:\users\sendi\desktop\vvs\vvs-projekat\earn&amp;learn\earn_learn.tests\bin\debug\net10.0\earn_learn.tests.dll" id="b18d5daf-7e5a-649f-f10f-ee81f13de139">
+      <Execution id="3295fa95-af09-4181-a21f-e57a5017ee11" />
+      <TestMethod codeBase="C:\Users\Sendi\Desktop\VVS\vvs-projekat\Earn&amp;Learn\Earn_Learn.Tests\bin\Debug\net10.0\Earn_Learn.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Task21Tests.Controllers.DashboardWhiteBoxTests" name="Dashboard_FilterTermina_ProvjeravaObaUslova" />
+    </UnitTest>
+    <UnitTest name="Dashboard_JedanTermin_PopunjavaDetalje (999999,&quot;nepostojeci&quot;,null,null)" storage="c:\users\sendi\desktop\vvs\vvs-projekat\earn&amp;learn\earn_learn.tests\bin\debug\net10.0\earn_learn.tests.dll" id="dc5f3bfc-e421-5b45-3b47-e981781d41eb">
+      <Execution id="736ab607-8a7d-4dca-8656-55a2424e5cce" />
+      <TestMethod codeBase="C:\Users\Sendi\Desktop\VVS\vvs-projekat\Earn&amp;Learn\Earn_Learn.Tests\bin\Debug\net10.0\Earn_Learn.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Task21Tests.Controllers.DashboardWhiteBoxTests" name="Dashboard_JedanTermin_PopunjavaDetalje" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="20ce95e5-dc95-1056-fa4c-6b6ff93c6332" executionId="10c141e0-6293-4a41-b352-47c3d17661b4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0565890b-db2c-8dfe-11e0-eced8b6dfd67" executionId="373dfd21-bae4-497b-9132-28d2a8984ded" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5e46843b-3802-d5bb-49cd-1022bc76a262" executionId="ec711e4a-b73e-43c7-a549-6ba78cefd321" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="93da48be-41ea-ae0b-612f-6192cbb29875" executionId="98cc1da1-2156-4583-ac22-7cfc3e499145" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="dc5f3bfc-e421-5b45-3b47-e981781d41eb" executionId="736ab607-8a7d-4dca-8656-55a2424e5cce" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="287e422c-bef3-c3d8-96ea-ddfe159d5f2e" executionId="804de3b0-c841-4803-bdfc-9bf47721210c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9eeeb246-f46f-5f70-12c7-04d609508822" executionId="255c9dfa-4a82-4653-834b-1de6f9b20b5e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f28079a3-aec2-ce7d-9760-27d3855648dd" executionId="58553d56-9fab-4241-a2e2-2fe46cc09023" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="898f78ec-cf68-2ead-4089-38430034846d" executionId="e5f7523a-8f19-47b9-94b3-9fbe613450c8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="61514c3c-5433-b5b3-e4f9-8077e480a7b7" executionId="2bf79377-65da-4731-898d-c9344abf0035" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6c287f29-e7ff-0494-860e-e556e965457c" executionId="d42290a1-ed1d-46da-a5bc-f40c86d5dee5" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c9999444-979e-ff8c-db06-b500d413cec7" executionId="f42a7232-d37e-4984-914f-dd57331bb19e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="3a4234aa-f314-7c84-0e8d-1a41dedba457" executionId="1db80f8b-2648-4d32-8b37-26b83d10f14e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4b68f459-cece-8d27-869b-7d1ca7da0bf9" executionId="707c2a5e-0f50-402d-8ddd-5252628239c2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b7d12b1b-1348-3a04-fa90-aaedb69bcbd3" executionId="08277e0b-457b-49ca-8fd7-4feca7cedad1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="71cfc96b-00cc-c29e-7c77-616aca24e90b" executionId="2f2321ae-c3b5-4171-8e5e-7c718cfc36b8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0621d1a1-51ac-f04a-7790-fb83f6c1145e" executionId="1d30824d-11d9-4233-8d7b-d2f574df0250" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="bd611e02-9f8c-dc4c-8150-1ad6553de4a6" executionId="ead8c4b8-ff98-4ca9-9f15-30b994aa9af2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2ee5e05f-099c-f1b7-df98-49ca973287ca" executionId="899a7201-2f66-48e9-8a28-db3deed53eb7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8cc4e148-079e-e5d3-8058-a538db3e47a5" executionId="f9c391b2-f120-4d64-9286-449b93794491" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8b7a5987-97f4-7463-7160-b45887e50d25" executionId="44cc2ec5-28e5-4f8f-b2bc-0a39b78630b9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2d8d1320-250c-d64f-3069-b83ca4f9f4ad" executionId="2b4f1bac-05b3-4440-b140-6fcad93a0c7a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="50ec9288-fa63-5885-1372-adf20757c233" executionId="469f266e-8f98-4500-abfd-58b212df0514" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="69bc44e6-5e0e-cbe3-aaf7-6345c0d14e82" executionId="ea2cef6f-fe7e-4425-9df1-41b67b0e9e22" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a87d5315-e9bb-d616-212b-59b7fda221ca" executionId="21e0433f-65db-47b6-8f86-eb06db40203d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5a92d20f-0bab-11f7-82af-31823f8e9dcd" executionId="55ded48b-1fa1-4bc7-b504-85ae6327bc7f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b18d5daf-7e5a-649f-f10f-ee81f13de139" executionId="3295fa95-af09-4181-a21f-e57a5017ee11" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d1278959-5865-ecbf-38c1-73c0c1ed30f9" executionId="6da1dd23-3ca5-4f0c-b7d3-0b308252e5fd" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="28" executed="28" passed="28" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>Test Parallelization enabled for C:\Users\Sendi\Desktop\VVS\vvs-projekat\Earn&amp;Learn\Earn_Learn.Tests\bin\Debug\net10.0\Earn_Learn.Tests.dll (Workers: 16, Scope: MethodLevel)&#xD;
+</StdOut>
+    </Output>
+    <CollectorDataEntries>
+      <Collector agentName="LENOVOLOQ15IAX9" uri="datacollector://microsoft/CoverletCodeCoverage/1.0" collectorDisplayName="XPlat code coverage">
+        <UriAttachments>
+          <UriAttachment>
+            <A href="LENOVOLOQ15IAX9\coverage.cobertura.xml"></A>
+          </UriAttachment>
+        </UriAttachments>
+      </Collector>
+    </CollectorDataEntries>
+  </ResultSummary>
+</TestRun>
