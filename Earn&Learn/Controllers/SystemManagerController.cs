@@ -353,6 +353,64 @@ namespace Earn_Learn.Controllers
         [Authorize]
         [HttpPost]
         [ValidateAntiForgeryToken]
+        public async Task<IActionResult> VerifikujTutora3(string id)
+        {
+            var tutor = await _userManager.FindByIdAsync(id);
+            if (tutor == null || tutor.Uloga != Uloga.Tutor)
+                return NotFound();
+
+            tutor.VerifikovanTutor = true;
+            var zaDodavanje = IzdvojiPredmeteNaCekanju(tutor);
+
+            if (zaDodavanje.Count > 0)
+            {
+                var postojeciIds = await _context.KorisnikPredmet
+                    .Where(kp => kp.idKorisnika == tutor.Id)
+                    .Select(kp => kp.idPredmeta)
+                    .ToListAsync();
+
+                foreach (var predmetId in zaDodavanje.Distinct().Except(postojeciIds))
+                {
+                    _context.KorisnikPredmet.Add(new KorisnikPredmet
+                    {
+                        idKorisnika = tutor.Id,
+                        idPredmeta = predmetId
+                    });
+                }
+            }
+
+            await _userManager.UpdateAsync(tutor);
+            await _context.SaveChangesAsync();
+
+            TempData["Uspjeh"] = $"Tutor {tutor.Ime} {tutor.Prezime} je uspješno verifikovan.";
+            return RedirectToAction(nameof(ZahtjeviZaVerifikaciju));
+        }
+
+        private static List<int> IzdvojiPredmeteNaCekanju(Korisnik tutor)
+        {
+            var zaDodavanje = new List<int>();
+
+            if (!string.IsNullOrEmpty(tutor.PredmetiNaCekanjuJson) && tutor.PredmetiNaCekanjuJson != "[]")
+            {
+                var ids = System.Text.Json.JsonSerializer.Deserialize<List<int>>(tutor.PredmetiNaCekanjuJson);
+                if (ids != null)
+                    zaDodavanje.AddRange(ids);
+            }
+
+            tutor.PredmetiNaCekanjuJson = "[]";
+
+            if (tutor.PredmetNaCekanjaId.HasValue)
+            {
+                zaDodavanje.Add(tutor.PredmetNaCekanjaId.Value);
+                tutor.PredmetNaCekanjaId = null;
+            }
+
+            return zaDodavanje;
+        }
+
+        [Authorize]
+        [HttpPost]
+        [ValidateAntiForgeryToken]
         public async Task<IActionResult> OdbijTutora(string id)
         {
             var tutor = await _userManager.FindByIdAsync(id);
