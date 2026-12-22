@@ -386,7 +386,74 @@ namespace Earn_Learn.Controllers
             return RedirectToAction(nameof(ZahtjeviZaVerifikaciju));
         }
 
+        private const string PraznaJsonLista = "[]";
+
+        [Authorize]
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> VerifikujTutoraRefactored(string id)
+        {
+            var tutor = await _userManager.FindByIdAsync(id);
+            if (!JeValidanTutor(tutor))
+                return NotFound();
+
+            tutor.VerifikovanTutor = true;
+            var zaDodavanje = IzdvojiPredmeteNaCekanjuRefactored(tutor);
+
+            if (zaDodavanje.Count > 0)
+                await DodajNovePredmeteAsync(tutor.Id, zaDodavanje);
+
+            await _userManager.UpdateAsync(tutor);
+            await _context.SaveChangesAsync();
+
+            TempData["Uspjeh"] = $"Tutor {tutor.Ime} {tutor.Prezime} je uspješno verifikovan.";
+            return RedirectToAction(nameof(ZahtjeviZaVerifikaciju));
+        }
+
+        private static bool JeValidanTutor(Korisnik tutor)
+            => tutor != null && tutor.Uloga == Uloga.Tutor;
+
+        private async Task DodajNovePredmeteAsync(string tutorId, List<int> zaDodavanje)
+        {
+            var postojeciIds = await _context.KorisnikPredmet
+                .Where(kp => kp.idKorisnika == tutorId)
+                .Select(kp => kp.idPredmeta)
+                .ToListAsync();
+
+            var noviPredmeti = zaDodavanje.Distinct()
+                .Except(postojeciIds)
+                .Select(predmetId => new KorisnikPredmet
+                {
+                    idKorisnika = tutorId,
+                    idPredmeta = predmetId
+                });
+
+            _context.KorisnikPredmet.AddRange(noviPredmeti);
+        }
+
         private static List<int> IzdvojiPredmeteNaCekanju(Korisnik tutor)
+        {
+            var zaDodavanje = new List<int>();
+
+            if (!string.IsNullOrEmpty(tutor.PredmetiNaCekanjuJson) && tutor.PredmetiNaCekanjuJson != PraznaJsonLista)
+            {
+                var ids = System.Text.Json.JsonSerializer.Deserialize<List<int>>(tutor.PredmetiNaCekanjuJson);
+                if (ids != null)
+                    zaDodavanje.AddRange(ids);
+            }
+
+            tutor.PredmetiNaCekanjuJson = PraznaJsonLista;
+
+            if (tutor.PredmetNaCekanjaId.HasValue)
+            {
+                zaDodavanje.Add(tutor.PredmetNaCekanjaId.Value);
+                tutor.PredmetNaCekanjaId = null;
+            }
+
+            return zaDodavanje;
+        }
+
+        private static List<int> IzdvojiPredmeteNaCekanjuRefactored(Korisnik tutor)
         {
             var zaDodavanje = new List<int>();
 
