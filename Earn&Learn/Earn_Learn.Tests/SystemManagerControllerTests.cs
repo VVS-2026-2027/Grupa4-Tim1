@@ -350,5 +350,38 @@ namespace Earn_Learn.Tests
             System.IO.File.WriteAllText("benchmark_rezultat.txt", rezultat);
             Console.WriteLine(rezultat);
         }
+
+        [TestMethod]
+        public async Task Benchmark_VerifikujTutora2()
+        {
+            const int iteracije = 1000;
+
+            for (int i = 0; i < 50; i++)
+            {
+                await _controller.VerifikujTutora2("tutor-1");
+            }
+
+            GC.Collect();
+            GC.WaitForPendingFinalizers();
+            GC.Collect();
+
+            long startMem = GC.GetAllocatedBytesForCurrentThread();
+            var sw = System.Diagnostics.Stopwatch.StartNew();
+
+            for (int i = 0; i < iteracije; i++)
+            {
+                await _controller.VerifikujTutora2("tutor-1");
+            }
+
+            sw.Stop();
+            long endMem = GC.GetAllocatedBytesForCurrentThread();
+
+            double prosjecnoUs = (sw.Elapsed.TotalMilliseconds * 1000.0) / iteracije;
+            double prosjecnoKb = (endMem - startMem) / 1024.0 / iteracije;
+
+            var rezultat = $"2. Objedinjene liste: {prosjecnoUs:F2} us | {prosjecnoKb:F2} KB po pozivu";
+            System.IO.File.AppendAllText("benchmark_rezultat.txt", rezultat + Environment.NewLine);
+            Console.WriteLine(rezultat);
+        }
     }
 }
