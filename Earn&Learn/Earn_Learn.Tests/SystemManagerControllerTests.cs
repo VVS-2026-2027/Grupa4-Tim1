@@ -215,5 +215,71 @@ namespace Earn_Learn.Tests
             Assert.IsInstanceOfType(await _controller.Detalji("nepostojeci"), typeof(NotFoundResult));
             Assert.IsInstanceOfType(await _controller.Obrisi("admin-1"), typeof(RedirectToActionResult));
         }
+
+        // white-box testovi
+
+        [TestMethod]
+        public async Task VerifikujTutora_KorisnikNijeTutor_VracaNotFound()
+        {
+            var result = await _controller.VerifikujTutora("admin-1");
+            Assert.IsInstanceOfType(result, typeof(NotFoundResult));
+        }
+
+        [TestMethod]
+        public async Task VerifikujTutora_NullJsonINemaPojedinacnogPredmeta_VerifikujeTutora()
+        {
+            _tutor.PredmetiNaCekanjuJson = null;
+            _tutor.PredmetNaCekanjaId = null;
+
+            var result = await _controller.VerifikujTutora("tutor-1") as RedirectToActionResult;
+
+            Assert.AreEqual("ZahtjeviZaVerifikaciju", result?.ActionName);
+            Assert.IsTrue(_tutor.VerifikovanTutor);
+            Assert.AreEqual("[]", _tutor.PredmetiNaCekanjuJson);
+            Assert.AreEqual(0, await _context.KorisnikPredmet.CountAsync(kp => kp.idKorisnika == "tutor-1"));
+        }
+
+        [TestMethod]
+        public async Task VerifikujTutora_JsonNullLista_NeDodajePredmeteIResetujeJson()
+        {
+            _tutor.PredmetiNaCekanjuJson = "null";
+            _tutor.PredmetNaCekanjaId = null;
+
+            var result = await _controller.VerifikujTutora("tutor-1") as RedirectToActionResult;
+
+            Assert.AreEqual("ZahtjeviZaVerifikaciju", result?.ActionName);
+            Assert.IsTrue(_tutor.VerifikovanTutor);
+            Assert.AreEqual("[]", _tutor.PredmetiNaCekanjuJson);
+            Assert.AreEqual(0, await _context.KorisnikPredmet.CountAsync(kp => kp.idKorisnika == "tutor-1"));
+        }
+
+        [TestMethod]
+        public async Task VerifikujTutora_JsonSaPostojecimPredmetom_NeDupliraPredmete()
+        {
+            _context.KorisnikPredmet.Add(new KorisnikPredmet { idKorisnika = "tutor-1", idPredmeta = 1 });
+            await _context.SaveChangesAsync();
+            _tutor.PredmetNaCekanjaId = null;
+
+            var result = await _controller.VerifikujTutora("tutor-1") as RedirectToActionResult;
+
+            Assert.AreEqual("ZahtjeviZaVerifikaciju", result?.ActionName);
+            Assert.AreEqual("[]", _tutor.PredmetiNaCekanjuJson);
+            Assert.AreEqual(2, await _context.KorisnikPredmet.CountAsync(kp => kp.idKorisnika == "tutor-1"));
+        }
+
+        [TestMethod]
+        public async Task VerifikujTutora_PojedinacniPredmetVecPostoji_NeDupliraIResetujeId()
+        {
+            _tutor.PredmetiNaCekanjuJson = "[]";
+            _tutor.PredmetNaCekanjaId = 3;
+            _context.KorisnikPredmet.Add(new KorisnikPredmet { idKorisnika = "tutor-1", idPredmeta = 3 });
+            await _context.SaveChangesAsync();
+
+            var result = await _controller.VerifikujTutora("tutor-1") as RedirectToActionResult;
+
+            Assert.AreEqual("ZahtjeviZaVerifikaciju", result?.ActionName);
+            Assert.IsNull(_tutor.PredmetNaCekanjaId);
+            Assert.AreEqual(1, await _context.KorisnikPredmet.CountAsync(kp => kp.idKorisnika == "tutor-1" && kp.idPredmeta == 3));
+        }
     }
 }
