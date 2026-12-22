@@ -229,6 +229,71 @@ namespace Earn_Learn.Controllers
             return RedirectToAction(nameof(ZahtjeviZaVerifikaciju));
         }
 
+        // 1. Batch + HashSet: zamjena N+1 upita (AnyAsync u petlji) jednim upitom u HashSet
+        [Authorize]
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> VerifikujTutora1(string id)
+        {
+            var tutor = await _userManager.FindByIdAsync(id);
+            if (tutor == null || tutor.Uloga != Uloga.Tutor)
+                return NotFound();
+
+            tutor.VerifikovanTutor = true;
+            tutor.PredmetiNaCekanjuJson ??= "[]";
+
+            bool imaJson = !string.IsNullOrEmpty(tutor.PredmetiNaCekanjuJson) && tutor.PredmetiNaCekanjuJson != "[]";
+            bool imaPojedinacni = tutor.PredmetNaCekanjaId.HasValue;
+
+            if (imaJson || imaPojedinacni)
+            {
+                var postojeciIds = (await _context.KorisnikPredmet
+                    .Where(kp => kp.idKorisnika == tutor.Id)
+                    .Select(kp => kp.idPredmeta)
+                    .ToListAsync())
+                    .ToHashSet();
+
+                if (imaJson)
+                {
+                    var ids = System.Text.Json.JsonSerializer.Deserialize<List<int>>(tutor.PredmetiNaCekanjuJson);
+                    if (ids != null)
+                    {
+                        foreach (var predmetId in ids)
+                        {
+                            if (postojeciIds.Add(predmetId))
+                            {
+                                _context.KorisnikPredmet.Add(new KorisnikPredmet
+                                {
+                                    idKorisnika = tutor.Id,
+                                    idPredmeta = predmetId
+                                });
+                            }
+                        }
+                    }
+                    tutor.PredmetiNaCekanjuJson = "[]";
+                }
+
+                if (imaPojedinacni)
+                {
+                    if (postojeciIds.Add(tutor.PredmetNaCekanjaId!.Value))
+                    {
+                        _context.KorisnikPredmet.Add(new KorisnikPredmet
+                        {
+                            idKorisnika = tutor.Id,
+                            idPredmeta = tutor.PredmetNaCekanjaId.Value
+                        });
+                    }
+                    tutor.PredmetNaCekanjaId = null;
+                }
+            }
+
+            await _userManager.UpdateAsync(tutor);
+            await _context.SaveChangesAsync();
+
+            TempData["Uspjeh"] = $"Tutor {tutor.Ime} {tutor.Prezime} je uspješno verifikovan.";
+            return RedirectToAction(nameof(ZahtjeviZaVerifikaciju));
+        }
+
         [Authorize]
         [HttpPost]
         [ValidateAntiForgeryToken]
