@@ -27,7 +27,7 @@ Metoda SystemManagerController.VerifikujTutora(string id) nije proširivana jer 
 ### 1.2. Kontrolni graf i IDE Code Metrics
 
 * **Rukom nacrtan kontrolni graf (CFG):**
-*(slika)*
+![Kontrolni graf](../dodatak_izvjestaju/amna_djip/kontrolniGraf.jpeg)
 * **Screenshot IDE Code Metrics alata:** 
 ![IDE Code Metrics](../dodatak_izvjestaju/amna_djip/CodeMetrics.png)
 * **Raspisane putanje u kontrolom grafu:** 
@@ -81,6 +81,7 @@ Metoda SystemManagerController.VerifikujTutora(string id) nije proširivana jer 
 ### 2.3. Dokaz izvršavanja i pokrivenosti
 
 **Screenshot Test Runner-a i Code Coverage alata:**
+
 ![White-box testovi i pokrivenost](../dodatak_izvjestaju/amna_djip/white-box_testovi_i_pokrivenost.png)
 ![Pokrivenost koda 1](../dodatak_izvjestaju/amna_djip/pokrivenost_kod.png)
 ![Pokrivenost koda 2](../dodatak_izvjestaju/amna_djip/pokrivenost_kod2.png)
