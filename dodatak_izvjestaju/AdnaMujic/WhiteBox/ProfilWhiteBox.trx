@@ -1,0 +1,141 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="c6993110-6f39-47e2-8eb7-a2e0977d622d" name="@Adna 2026-12-24 00:55:04" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-24T00:55:04.1690855+01:00" queuing="2026-12-24T00:55:04.1690856+01:00" start="2026-12-24T00:54:57.5012264+01:00" finish="2026-12-24T00:55:05.6328978+01:00" />
+  <TestSettings name="default" id="673c7574-0632-49e5-abfc-ac8f49ac62a1">
+    <Deployment runDeploymentRoot="_Adna_2026-12-24_00_55_04" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="bd7a6e4e-db4c-49d4-9d9b-cb2bc232c144" testId="c5598457-79de-831a-06d5-e62f7d7e1be0" testName="Profil_ValidanTutorBezPodataka_VracaPrazanModel" computerName="Adna" duration="00:00:02.1618462" startTime="2026-12-24T00:55:02.3133181+01:00" endTime="2026-12-24T00:55:04.5071506+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="bd7a6e4e-db4c-49d4-9d9b-cb2bc232c144" />
+    <UnitTestResult executionId="40de2f43-8899-4497-b360-feb35c676256" testId="7f626a76-65c2-95d8-8c27-4151e6c1125b" testName="Profil_StudentNijePronadjen_KoristiZadanoIme" computerName="Adna" duration="00:00:02.1498941" startTime="2026-12-24T00:55:02.3129488+01:00" endTime="2026-12-24T00:55:04.4951601+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="40de2f43-8899-4497-b360-feb35c676256" />
+    <UnitTestResult executionId="a1997975-d82e-4610-891c-4d32612c660c" testId="9bac9efa-a444-c06c-a16b-a75f101d1bf7" testName="Profil_StudentBezImena_KoristiZadanoIme" computerName="Adna" duration="00:00:02.1497879" startTime="2026-12-24T00:55:02.3113361+01:00" endTime="2026-12-24T00:55:04.4950313+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a1997975-d82e-4610-891c-4d32612c660c" />
+    <UnitTestResult executionId="5c0a9316-91ad-44da-bf2f-67041ca63db7" testId="84307f90-6e58-fc9d-d35d-bd0a3eda6eef" testName="Profil_FilterTermina_ProvjeravaSvakiUslov (True,False,True,0)" computerName="Adna" duration="00:00:00.0869739" startTime="2026-12-24T00:55:04.5031735+01:00" endTime="2026-12-24T00:55:04.5944789+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5c0a9316-91ad-44da-bf2f-67041ca63db7" />
+    <UnitTestResult executionId="aba9b890-6b1e-4c86-acfc-69cd757b0e78" testId="dccf1697-efb9-5614-1a26-fdebf7b87dce" testName="Profil_ViseTermina_SortiraIPopunjavaDictionary" computerName="Adna" duration="00:00:00.1099175" startTime="2026-12-24T00:55:04.5079701+01:00" endTime="2026-12-24T00:55:04.6180402+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="aba9b890-6b1e-4c86-acfc-69cd757b0e78" />
+    <UnitTestResult executionId="85105a8a-fd46-4f51-891d-e74a98eb0c46" testId="91fbee29-948f-92d2-ec84-05d8a1a0c1d7" testName="Profil_RecenzijaSaStudentom_VracaImeStudenta" computerName="Adna" duration="00:00:02.1507520" startTime="2026-12-24T00:55:02.3145413+01:00" endTime="2026-12-24T00:55:04.4960471+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="85105a8a-fd46-4f51-891d-e74a98eb0c46" />
+    <UnitTestResult executionId="f5e2e68d-e358-4efc-9823-42efbb080666" testId="e96cfd2c-f402-654e-b460-69054035d45f" testName="Profil_FilterTermina_ProvjeravaSvakiUslov (True,True,True,1)" computerName="Adna" duration="00:00:00.0873328" startTime="2026-12-24T00:55:04.4999486+01:00" endTime="2026-12-24T00:55:04.5944684+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f5e2e68d-e358-4efc-9823-42efbb080666" />
+    <UnitTestResult executionId="27c9411c-34a4-4582-81e4-a64191ff24bb" testId="eee956ad-54ff-dfc0-7f40-da3308eb1488" testName="Profil_NeispravnaProsjecnaOcjena_AzuriraTutora" computerName="Adna" duration="00:00:02.1624877" startTime="2026-12-24T00:55:02.3106828+01:00" endTime="2026-12-24T00:55:04.5077113+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="27c9411c-34a4-4582-81e4-a64191ff24bb" />
+    <UnitTestResult executionId="031ab8c4-659b-4410-9bff-eea0241c5c5b" testId="a2cd0269-ab73-6a7e-b3a9-adabedab2a03" testName="Profil_ViseRecenzija_RacunaProsjekISortira" computerName="Adna" duration="00:00:01.3450708" startTime="2026-12-24T00:55:03.1509345+01:00" endTime="2026-12-24T00:55:04.4962090+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="031ab8c4-659b-4410-9bff-eea0241c5c5b" />
+    <UnitTestResult executionId="81ab8594-99e2-449a-80f8-64761742954a" testId="0081514b-8b04-b886-5a55-6be3bfd99ce1" testName="Profil_NepostojeciPredmet_KoristiZadanuOznaku" computerName="Adna" duration="00:00:00.1318070" startTime="2026-12-24T00:55:04.5004453+01:00" endTime="2026-12-24T00:55:04.6324348+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="81ab8594-99e2-449a-80f8-64761742954a" />
+    <UnitTestResult executionId="2fca62fe-a215-4335-ad6e-c590830e0225" testId="0d11cb86-0044-e5c6-af43-99b80c56f179" testName="Profil_FilterTermina_ProvjeravaSvakiUslov (False,True,True,0)" computerName="Adna" duration="00:00:00.0864411" startTime="2026-12-24T00:55:04.4978977+01:00" endTime="2026-12-24T00:55:04.5941998+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2fca62fe-a215-4335-ad6e-c590830e0225" />
+    <UnitTestResult executionId="a290f560-ec77-4d95-9eaa-77001cfe4335" testId="2eeef921-9ee5-868f-7b54-6a3a99748d79" testName="Profil_TerminBezPredmeta_NeDodajeUDictionary" computerName="Adna" duration="00:00:00.4375431" startTime="2026-12-24T00:55:04.0575170+01:00" endTime="2026-12-24T00:55:04.4953139+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a290f560-ec77-4d95-9eaa-77001cfe4335" />
+    <UnitTestResult executionId="a1ae3a4c-2d78-41b5-8ba9-c189f80e598f" testId="66820a22-e9ce-7758-d6df-8f0a680dece3" testName="Profil_TerminSaPredmetom_DodajeNazivUDictionary" computerName="Adna" duration="00:00:00.4349944" startTime="2026-12-24T00:55:04.0599051+01:00" endTime="2026-12-24T00:55:04.4951539+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a1ae3a4c-2d78-41b5-8ba9-c189f80e598f" />
+    <UnitTestResult executionId="8b7e2490-1b1e-48e2-9187-ae8d3a4871e8" testId="05139bc5-c93d-a12c-d1dd-eeae963fd2c5" testName="Profil_ViseTutora_VracaSamoPripadajucePodatke" computerName="Adna" duration="00:00:00.1347228" startTime="2026-12-24T00:55:04.5086746+01:00" endTime="2026-12-24T00:55:04.6455857+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8b7e2490-1b1e-48e2-9187-ae8d3a4871e8" />
+    <UnitTestResult executionId="fa4ef373-9999-43e3-9682-f74d72fb274f" testId="dde80831-3ec6-8ad0-f9a8-67ab71c2509a" testName="Profil_FilterTermina_ProvjeravaSvakiUslov (True,True,False,0)" computerName="Adna" duration="00:00:00.0865201" startTime="2026-12-24T00:55:04.5061974+01:00" endTime="2026-12-24T00:55:04.5937170+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="fa4ef373-9999-43e3-9682-f74d72fb274f" />
+    <UnitTestResult executionId="53158685-54cf-4294-9c27-8b16d61d6ee4" testId="9b79a8f9-8fef-0da4-8c45-69e002a3673d" testName="Profil_KorisnikNijeTutor_VracaNotFound" computerName="Adna" duration="00:00:01.6953862" startTime="2026-12-24T00:55:02.3140738+01:00" endTime="2026-12-24T00:55:04.0406175+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="53158685-54cf-4294-9c27-8b16d61d6ee4" />
+    <UnitTestResult executionId="95f49bb5-c1b9-40df-8bb7-076c4032cc04" testId="225e18b6-f5db-df83-e020-6f1c2e366220" testName="Profil_NepostojeciTutor_VracaNotFound" computerName="Adna" duration="00:00:01.6024900" startTime="2026-12-24T00:55:02.3119711+01:00" endTime="2026-12-24T00:55:03.9539979+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="95f49bb5-c1b9-40df-8bb7-076c4032cc04" />
+    <UnitTestResult executionId="37e2e574-9b8c-43af-9ada-dd58b781d158" testId="cee57051-c693-c0b6-40dc-15b302f4dfbd" testName="Profil_PredmetBezNaziva_KoristiZadanuOznaku" computerName="Adna" duration="00:00:00.0943677" startTime="2026-12-24T00:55:04.4990308+01:00" endTime="2026-12-24T00:55:04.5936192+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="37e2e574-9b8c-43af-9ada-dd58b781d158" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="Profil_KorisnikNijeTutor_VracaNotFound" storage="/home/adnadev/earnlearn-artifacts/bin/earn_learn.tests/debug/earn_learn.tests.dll" id="9b79a8f9-8fef-0da4-8c45-69e002a3673d">
+      <Execution id="53158685-54cf-4294-9c27-8b16d61d6ee4" />
+      <TestMethod codeBase="/home/adnadev/earnlearn-artifacts/bin/Earn_Learn.Tests/debug/Earn_Learn.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Task21Tests.Controllers.ProfilWhiteBoxTests" name="Profil_KorisnikNijeTutor_VracaNotFound" />
+    </UnitTest>
+    <UnitTest name="Profil_StudentBezImena_KoristiZadanoIme" storage="/home/adnadev/earnlearn-artifacts/bin/earn_learn.tests/debug/earn_learn.tests.dll" id="9bac9efa-a444-c06c-a16b-a75f101d1bf7">
+      <Execution id="a1997975-d82e-4610-891c-4d32612c660c" />
+      <TestMethod codeBase="/home/adnadev/earnlearn-artifacts/bin/Earn_Learn.Tests/debug/Earn_Learn.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Task21Tests.Controllers.ProfilWhiteBoxTests" name="Profil_StudentBezImena_KoristiZadanoIme" />
+    </UnitTest>
+    <UnitTest name="Profil_FilterTermina_ProvjeravaSvakiUslov (False,True,True,0)" storage="/home/adnadev/earnlearn-artifacts/bin/earn_learn.tests/debug/earn_learn.tests.dll" id="0d11cb86-0044-e5c6-af43-99b80c56f179">
+      <Execution id="2fca62fe-a215-4335-ad6e-c590830e0225" />
+      <TestMethod codeBase="/home/adnadev/earnlearn-artifacts/bin/Earn_Learn.Tests/debug/Earn_Learn.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Task21Tests.Controllers.ProfilWhiteBoxTests" name="Profil_FilterTermina_ProvjeravaSvakiUslov" />
+    </UnitTest>
+    <UnitTest name="Profil_FilterTermina_ProvjeravaSvakiUslov (True,True,False,0)" storage="/home/adnadev/earnlearn-artifacts/bin/earn_learn.tests/debug/earn_learn.tests.dll" id="dde80831-3ec6-8ad0-f9a8-67ab71c2509a">
+      <Execution id="fa4ef373-9999-43e3-9682-f74d72fb274f" />
+      <TestMethod codeBase="/home/adnadev/earnlearn-artifacts/bin/Earn_Learn.Tests/debug/Earn_Learn.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Task21Tests.Controllers.ProfilWhiteBoxTests" name="Profil_FilterTermina_ProvjeravaSvakiUslov" />
+    </UnitTest>
+    <UnitTest name="Profil_NepostojeciPredmet_KoristiZadanuOznaku" storage="/home/adnadev/earnlearn-artifacts/bin/earn_learn.tests/debug/earn_learn.tests.dll" id="0081514b-8b04-b886-5a55-6be3bfd99ce1">
+      <Execution id="81ab8594-99e2-449a-80f8-64761742954a" />
+      <TestMethod codeBase="/home/adnadev/earnlearn-artifacts/bin/Earn_Learn.Tests/debug/Earn_Learn.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Task21Tests.Controllers.ProfilWhiteBoxTests" name="Profil_NepostojeciPredmet_KoristiZadanuOznaku" />
+    </UnitTest>
+    <UnitTest name="Profil_TerminSaPredmetom_DodajeNazivUDictionary" storage="/home/adnadev/earnlearn-artifacts/bin/earn_learn.tests/debug/earn_learn.tests.dll" id="66820a22-e9ce-7758-d6df-8f0a680dece3">
+      <Execution id="a1ae3a4c-2d78-41b5-8ba9-c189f80e598f" />
+      <TestMethod codeBase="/home/adnadev/earnlearn-artifacts/bin/Earn_Learn.Tests/debug/Earn_Learn.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Task21Tests.Controllers.ProfilWhiteBoxTests" name="Profil_TerminSaPredmetom_DodajeNazivUDictionary" />
+    </UnitTest>
+    <UnitTest name="Profil_StudentNijePronadjen_KoristiZadanoIme" storage="/home/adnadev/earnlearn-artifacts/bin/earn_learn.tests/debug/earn_learn.tests.dll" id="7f626a76-65c2-95d8-8c27-4151e6c1125b">
+      <Execution id="40de2f43-8899-4497-b360-feb35c676256" />
+      <TestMethod codeBase="/home/adnadev/earnlearn-artifacts/bin/Earn_Learn.Tests/debug/Earn_Learn.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Task21Tests.Controllers.ProfilWhiteBoxTests" name="Profil_StudentNijePronadjen_KoristiZadanoIme" />
+    </UnitTest>
+    <UnitTest name="Profil_ViseTermina_SortiraIPopunjavaDictionary" storage="/home/adnadev/earnlearn-artifacts/bin/earn_learn.tests/debug/earn_learn.tests.dll" id="dccf1697-efb9-5614-1a26-fdebf7b87dce">
+      <Execution id="aba9b890-6b1e-4c86-acfc-69cd757b0e78" />
+      <TestMethod codeBase="/home/adnadev/earnlearn-artifacts/bin/Earn_Learn.Tests/debug/Earn_Learn.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Task21Tests.Controllers.ProfilWhiteBoxTests" name="Profil_ViseTermina_SortiraIPopunjavaDictionary" />
+    </UnitTest>
+    <UnitTest name="Profil_TerminBezPredmeta_NeDodajeUDictionary" storage="/home/adnadev/earnlearn-artifacts/bin/earn_learn.tests/debug/earn_learn.tests.dll" id="2eeef921-9ee5-868f-7b54-6a3a99748d79">
+      <Execution id="a290f560-ec77-4d95-9eaa-77001cfe4335" />
+      <TestMethod codeBase="/home/adnadev/earnlearn-artifacts/bin/Earn_Learn.Tests/debug/Earn_Learn.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Task21Tests.Controllers.ProfilWhiteBoxTests" name="Profil_TerminBezPredmeta_NeDodajeUDictionary" />
+    </UnitTest>
+    <UnitTest name="Profil_ViseTutora_VracaSamoPripadajucePodatke" storage="/home/adnadev/earnlearn-artifacts/bin/earn_learn.tests/debug/earn_learn.tests.dll" id="05139bc5-c93d-a12c-d1dd-eeae963fd2c5">
+      <Execution id="8b7e2490-1b1e-48e2-9187-ae8d3a4871e8" />
+      <TestMethod codeBase="/home/adnadev/earnlearn-artifacts/bin/Earn_Learn.Tests/debug/Earn_Learn.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Task21Tests.Controllers.ProfilWhiteBoxTests" name="Profil_ViseTutora_VracaSamoPripadajucePodatke" />
+    </UnitTest>
+    <UnitTest name="Profil_ViseRecenzija_RacunaProsjekISortira" storage="/home/adnadev/earnlearn-artifacts/bin/earn_learn.tests/debug/earn_learn.tests.dll" id="a2cd0269-ab73-6a7e-b3a9-adabedab2a03">
+      <Execution id="031ab8c4-659b-4410-9bff-eea0241c5c5b" />
+      <TestMethod codeBase="/home/adnadev/earnlearn-artifacts/bin/Earn_Learn.Tests/debug/Earn_Learn.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Task21Tests.Controllers.ProfilWhiteBoxTests" name="Profil_ViseRecenzija_RacunaProsjekISortira" />
+    </UnitTest>
+    <UnitTest name="Profil_RecenzijaSaStudentom_VracaImeStudenta" storage="/home/adnadev/earnlearn-artifacts/bin/earn_learn.tests/debug/earn_learn.tests.dll" id="91fbee29-948f-92d2-ec84-05d8a1a0c1d7">
+      <Execution id="85105a8a-fd46-4f51-891d-e74a98eb0c46" />
+      <TestMethod codeBase="/home/adnadev/earnlearn-artifacts/bin/Earn_Learn.Tests/debug/Earn_Learn.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Task21Tests.Controllers.ProfilWhiteBoxTests" name="Profil_RecenzijaSaStudentom_VracaImeStudenta" />
+    </UnitTest>
+    <UnitTest name="Profil_NeispravnaProsjecnaOcjena_AzuriraTutora" storage="/home/adnadev/earnlearn-artifacts/bin/earn_learn.tests/debug/earn_learn.tests.dll" id="eee956ad-54ff-dfc0-7f40-da3308eb1488">
+      <Execution id="27c9411c-34a4-4582-81e4-a64191ff24bb" />
+      <TestMethod codeBase="/home/adnadev/earnlearn-artifacts/bin/Earn_Learn.Tests/debug/Earn_Learn.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Task21Tests.Controllers.ProfilWhiteBoxTests" name="Profil_NeispravnaProsjecnaOcjena_AzuriraTutora" />
+    </UnitTest>
+    <UnitTest name="Profil_ValidanTutorBezPodataka_VracaPrazanModel" storage="/home/adnadev/earnlearn-artifacts/bin/earn_learn.tests/debug/earn_learn.tests.dll" id="c5598457-79de-831a-06d5-e62f7d7e1be0">
+      <Execution id="bd7a6e4e-db4c-49d4-9d9b-cb2bc232c144" />
+      <TestMethod codeBase="/home/adnadev/earnlearn-artifacts/bin/Earn_Learn.Tests/debug/Earn_Learn.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Task21Tests.Controllers.ProfilWhiteBoxTests" name="Profil_ValidanTutorBezPodataka_VracaPrazanModel" />
+    </UnitTest>
+    <UnitTest name="Profil_NepostojeciTutor_VracaNotFound" storage="/home/adnadev/earnlearn-artifacts/bin/earn_learn.tests/debug/earn_learn.tests.dll" id="225e18b6-f5db-df83-e020-6f1c2e366220">
+      <Execution id="95f49bb5-c1b9-40df-8bb7-076c4032cc04" />
+      <TestMethod codeBase="/home/adnadev/earnlearn-artifacts/bin/Earn_Learn.Tests/debug/Earn_Learn.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Task21Tests.Controllers.ProfilWhiteBoxTests" name="Profil_NepostojeciTutor_VracaNotFound" />
+    </UnitTest>
+    <UnitTest name="Profil_PredmetBezNaziva_KoristiZadanuOznaku" storage="/home/adnadev/earnlearn-artifacts/bin/earn_learn.tests/debug/earn_learn.tests.dll" id="cee57051-c693-c0b6-40dc-15b302f4dfbd">
+      <Execution id="37e2e574-9b8c-43af-9ada-dd58b781d158" />
+      <TestMethod codeBase="/home/adnadev/earnlearn-artifacts/bin/Earn_Learn.Tests/debug/Earn_Learn.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Task21Tests.Controllers.ProfilWhiteBoxTests" name="Profil_PredmetBezNaziva_KoristiZadanuOznaku" />
+    </UnitTest>
+    <UnitTest name="Profil_FilterTermina_ProvjeravaSvakiUslov (True,False,True,0)" storage="/home/adnadev/earnlearn-artifacts/bin/earn_learn.tests/debug/earn_learn.tests.dll" id="84307f90-6e58-fc9d-d35d-bd0a3eda6eef">
+      <Execution id="5c0a9316-91ad-44da-bf2f-67041ca63db7" />
+      <TestMethod codeBase="/home/adnadev/earnlearn-artifacts/bin/Earn_Learn.Tests/debug/Earn_Learn.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Task21Tests.Controllers.ProfilWhiteBoxTests" name="Profil_FilterTermina_ProvjeravaSvakiUslov" />
+    </UnitTest>
+    <UnitTest name="Profil_FilterTermina_ProvjeravaSvakiUslov (True,True,True,1)" storage="/home/adnadev/earnlearn-artifacts/bin/earn_learn.tests/debug/earn_learn.tests.dll" id="e96cfd2c-f402-654e-b460-69054035d45f">
+      <Execution id="f5e2e68d-e358-4efc-9823-42efbb080666" />
+      <TestMethod codeBase="/home/adnadev/earnlearn-artifacts/bin/Earn_Learn.Tests/debug/Earn_Learn.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Task21Tests.Controllers.ProfilWhiteBoxTests" name="Profil_FilterTermina_ProvjeravaSvakiUslov" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="c5598457-79de-831a-06d5-e62f7d7e1be0" executionId="bd7a6e4e-db4c-49d4-9d9b-cb2bc232c144" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7f626a76-65c2-95d8-8c27-4151e6c1125b" executionId="40de2f43-8899-4497-b360-feb35c676256" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9bac9efa-a444-c06c-a16b-a75f101d1bf7" executionId="a1997975-d82e-4610-891c-4d32612c660c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="84307f90-6e58-fc9d-d35d-bd0a3eda6eef" executionId="5c0a9316-91ad-44da-bf2f-67041ca63db7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="dccf1697-efb9-5614-1a26-fdebf7b87dce" executionId="aba9b890-6b1e-4c86-acfc-69cd757b0e78" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="91fbee29-948f-92d2-ec84-05d8a1a0c1d7" executionId="85105a8a-fd46-4f51-891d-e74a98eb0c46" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e96cfd2c-f402-654e-b460-69054035d45f" executionId="f5e2e68d-e358-4efc-9823-42efbb080666" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="eee956ad-54ff-dfc0-7f40-da3308eb1488" executionId="27c9411c-34a4-4582-81e4-a64191ff24bb" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a2cd0269-ab73-6a7e-b3a9-adabedab2a03" executionId="031ab8c4-659b-4410-9bff-eea0241c5c5b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0081514b-8b04-b886-5a55-6be3bfd99ce1" executionId="81ab8594-99e2-449a-80f8-64761742954a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0d11cb86-0044-e5c6-af43-99b80c56f179" executionId="2fca62fe-a215-4335-ad6e-c590830e0225" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2eeef921-9ee5-868f-7b54-6a3a99748d79" executionId="a290f560-ec77-4d95-9eaa-77001cfe4335" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="66820a22-e9ce-7758-d6df-8f0a680dece3" executionId="a1ae3a4c-2d78-41b5-8ba9-c189f80e598f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="05139bc5-c93d-a12c-d1dd-eeae963fd2c5" executionId="8b7e2490-1b1e-48e2-9187-ae8d3a4871e8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="dde80831-3ec6-8ad0-f9a8-67ab71c2509a" executionId="fa4ef373-9999-43e3-9682-f74d72fb274f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9b79a8f9-8fef-0da4-8c45-69e002a3673d" executionId="53158685-54cf-4294-9c27-8b16d61d6ee4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="225e18b6-f5db-df83-e020-6f1c2e366220" executionId="95f49bb5-c1b9-40df-8bb7-076c4032cc04" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="cee57051-c693-c0b6-40dc-15b302f4dfbd" executionId="37e2e574-9b8c-43af-9ada-dd58b781d158" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="18" executed="18" passed="18" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>Test Parallelization enabled for /home/adnadev/earnlearn-artifacts/bin/Earn_Learn.Tests/debug/Earn_Learn.Tests.dll (Workers: 8, Scope: MethodLevel)
+</StdOut>
+    </Output>
+    <CollectorDataEntries>
+      <Collector agentName="Adna" uri="datacollector://microsoft/CoverletCodeCoverage/1.0" collectorDisplayName="XPlat code coverage">
+        <UriAttachments>
+          <UriAttachment>
+            <A href="Adna/coverage.cobertura.xml"></A>
+          </UriAttachment>
+        </UriAttachments>
+      </Collector>
+    </CollectorDataEntries>
+  </ResultSummary>
+</TestRun>
