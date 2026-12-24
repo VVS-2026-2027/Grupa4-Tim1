@@ -1,4 +1,4 @@
-using System.Diagnostics;
+﻿using System.Diagnostics;
 using Earn_Learn.Controllers;
 using Earn_Learn.Enums;
 using Earn_Learn.Models;
@@ -141,4 +141,10 @@ public class ProfilBenchmarkTests
             (controller, id) => controller.Profil3(id));
     }
 
+    [TestMethod]
+    public async Task Benchmark_Profil4()
+    {
+        await Izmjeri("Profil4 - nakon refaktoringa",
+            (controller, id) => controller.Profil4(id));
+    }
 }

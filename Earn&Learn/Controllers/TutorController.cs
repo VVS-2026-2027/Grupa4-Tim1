@@ -1,4 +1,4 @@
-using Earn_Learn.Data;
+﻿using Earn_Learn.Data;
 using Earn_Learn.Enums;
 using Earn_Learn.Models;
 using Earn_Learn.Security;
@@ -526,6 +526,147 @@ namespace Earn_Learn.Controllers
 
             return View(model);
         }
+
+        [NonAction]
+        public async Task<IActionResult> Profil4(string id)
+        {
+            var tutor = await _userManager.FindByIdAsync(id);
+
+            if (tutor == null || tutor.Uloga != Uloga.Tutor)
+                return NotFound();
+
+            var predmeti = await DohvatiPredmeteProfilaAsync(id);
+            var recenzije = await DohvatiRecenzijeProfilaAsync(id);
+
+            var prosjecnaOcjena =
+                await AzurirajOcjenuProfilaAsync(tutor, recenzije);
+
+            var recenzijeViewModel =
+                await KreirajRecenzijeProfilaAsync(recenzije);
+
+            var dostupniTermini =
+                await DohvatiTermineProfilaAsync(id);
+
+            ViewBag.TerminPredmeti =
+                await KreirajNaziveTerminaAsync(dostupniTermini);
+
+            var model = new TutorProfilViewModel
+            {
+                Tutor = tutor,
+                Predmeti = predmeti,
+                Recenzije = recenzijeViewModel,
+                DostupniTermini = dostupniTermini,
+                ProsjecnaOcjena = prosjecnaOcjena,
+                UkupnoRecenzija = recenzije.Count
+            };
+
+            return View(model);
+        }
+
+        private async Task<List<Predmet>> DohvatiPredmeteProfilaAsync(
+            string tutorId)
+        {
+            var predmetiIds = await _context.KorisnikPredmet
+                .Where(kp => kp.idKorisnika == tutorId)
+                .Select(kp => kp.idPredmeta)
+                .ToListAsync();
+
+            return await _context.Predmet
+                .Where(p => predmetiIds.Contains(p.id))
+                .ToListAsync();
+        }
+
+        private async Task<List<Recenzija>> DohvatiRecenzijeProfilaAsync(
+            string tutorId)
+        {
+            return await _context.Recenzija
+                .Where(r => r.idTutora == tutorId)
+                .OrderByDescending(r => r.datumRecenzije)
+                .ToListAsync();
+        }
+
+        private async Task<double> AzurirajOcjenuProfilaAsync(
+            Korisnik tutor, List<Recenzija> recenzije)
+        {
+            double prosjecnaOcjena = recenzije.Count > 0
+                ? recenzije.Average(r => r.ocjena)
+                : 0;
+
+            if (tutor.ProsjecnaOcjena != prosjecnaOcjena)
+            {
+                tutor.ProsjecnaOcjena = prosjecnaOcjena;
+                await _userManager.UpdateAsync(tutor);
+            }
+
+            return prosjecnaOcjena;
+        }
+
+        private async Task<List<RecenzijaViewModel>>
+            KreirajRecenzijeProfilaAsync(List<Recenzija> recenzije)
+        {
+            const string podrazumijevanoIme = "Student";
+
+            var studentiIds = recenzije
+                .Select(r => r.idStudenta)
+                .Where(id => id != null)
+                .Distinct()
+                .ToList();
+
+            var studenti = await _context.Users
+                .Where(s => studentiIds.Contains(s.Id))
+                .ToListAsync();
+
+            var imenaStudenata = studenti
+                .ToDictionary(s => s.Id, s => s.Ime);
+
+            return recenzije.Select(rec => new RecenzijaViewModel
+            {
+                Recenzija = rec,
+                ImeStudenta = rec.idStudenta != null
+                    ? imenaStudenata.GetValueOrDefault(rec.idStudenta)
+                        ?? podrazumijevanoIme
+                    : podrazumijevanoIme
+            }).ToList();
+        }
+
+        private async Task<List<Termin>> DohvatiTermineProfilaAsync(
+            string tutorId)
+        {
+            return await _context.Termin
+                .Where(t => t.idTutora == tutorId
+                         && t.datumIVrijeme >= DateTime.Now
+                         && t.status == StatusTermina.Slobodan)
+                .OrderBy(t => t.datumIVrijeme)
+                .ToListAsync();
+        }
+
+        private async Task<Dictionary<int, string>>
+            KreirajNaziveTerminaAsync(List<Termin> termini)
+        {
+            const string podrazumijevaniNaziv = "—";
+
+            var predmetiIds = termini
+                .Where(t => t.idPredmeta.HasValue)
+                .Select(t => t.idPredmeta.GetValueOrDefault())
+                .Distinct()
+                .ToList();
+
+            var predmeti = await _context.Predmet
+                .Where(p => predmetiIds.Contains(p.id))
+                .ToListAsync();
+
+            var naziviPredmeta = predmeti
+                .ToDictionary(p => p.id, p => p.naziv);
+
+            return termini
+                .Where(t => t.idPredmeta.HasValue)
+                .ToDictionary(
+                    t => t.id,
+                    t => naziviPredmeta.GetValueOrDefault(
+                        t.idPredmeta.GetValueOrDefault())
+                        ?? podrazumijevaniNaziv);
+        }
+
 
         [Authorize]
         [HttpPost]
