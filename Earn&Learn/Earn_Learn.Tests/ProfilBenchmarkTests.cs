@@ -119,6 +119,12 @@ public class ProfilBenchmarkTests
         Console.WriteLine("==================================");
     }
 
+    [TestMethod]
+    public async Task Benchmark_Profil1()
+    {
+        await Izmjeri("Profil1 - eliminacija redundantnog racunanja",
+            (controller, id) => controller.Profil1(id));
+    }
 
 
 
