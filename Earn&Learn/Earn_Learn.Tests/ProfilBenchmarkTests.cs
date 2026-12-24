@@ -134,5 +134,11 @@ public class ProfilBenchmarkTests
     }
 
 
+    [TestMethod]
+    public async Task Benchmark_Profil3()
+    {
+        await Izmjeri("Profil3 - eliminacija N+1 upita",
+            (controller, id) => controller.Profil3(id));
+    }
 
 }
