@@ -207,7 +207,15 @@ namespace Earn_Learn.Controllers
                 .ToListAsync();
 
             foreach (var t in tutori)
-                t.Rang = (t.ProsjecnaOcjena * 0.7) + (t.BrojOdrzanihCasova * 0.3);
+            {
+                t.Rang = (t.ProsjecnaOcjena * 0.7) +
+                         (t.BrojOdrzanihCasova * 0.3);
+
+                if (t.BrojOdrzanihCasova >= 10)
+                {
+                    t.Rang += 1;
+                }
+            }
 
             int n = tutori.Count;
             for (int i = 0; i < n - 1; i++)
