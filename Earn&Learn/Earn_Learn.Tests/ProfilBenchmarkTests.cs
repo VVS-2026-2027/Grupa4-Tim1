@@ -126,6 +126,12 @@ public class ProfilBenchmarkTests
             (controller, id) => controller.Profil1(id));
     }
 
+    [TestMethod]
+    public async Task Benchmark_Profil2()
+    {
+        await Izmjeri("Profil2 - projekcija podataka",
+            (controller, id) => controller.Profil2(id));
+    }
 
 
 

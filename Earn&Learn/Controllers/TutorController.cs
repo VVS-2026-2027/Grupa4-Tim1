@@ -341,6 +341,80 @@ namespace Earn_Learn.Controllers
             return View(model);
         }
 
+        [NonAction]
+        public async Task<IActionResult> Profil2(string id)
+        {
+            var tutor = await _userManager.FindByIdAsync(id);
+            if (tutor == null || tutor.Uloga != Uloga.Tutor)
+                return NotFound();
+
+            var idPredmeta = await _context.KorisnikPredmet
+    .Where(kp => kp.idKorisnika == id)
+    .Select(kp => kp.idPredmeta)
+    .ToListAsync();
+
+            var predmeti = await _context.Predmet
+                .Where(p => idPredmeta.Contains(p.id))
+                .ToListAsync();
+
+            var recenzijeRaw = await _context.Recenzija
+                .Where(r => r.idTutora == id)
+                .OrderByDescending(r => r.datumRecenzije)
+                .ToListAsync();
+
+            var stvarnaProsjecna = recenzijeRaw.Any()
+                ? recenzijeRaw.Average(r => r.ocjena)
+                : 0;
+
+            if (tutor.ProsjecnaOcjena != stvarnaProsjecna)
+            {
+                tutor.ProsjecnaOcjena = stvarnaProsjecna;
+                await _userManager.UpdateAsync(tutor);
+            }
+
+            var recenzijeViewModel = new List<RecenzijaViewModel>();
+            foreach (var rec in recenzijeRaw)
+            {
+                var student = await _context.Users.FindAsync(rec.idStudenta);
+                recenzijeViewModel.Add(new RecenzijaViewModel
+                {
+                    Recenzija = rec,
+                    ImeStudenta = student?.Ime ?? "Student"
+                });
+            }
+
+            var dostupniTermini = await _context.Termin
+                .Where(t => t.idTutora == id
+                         && t.datumIVrijeme >= DateTime.Now
+                         && t.status == StatusTermina.Slobodan)
+                .OrderBy(t => t.datumIVrijeme)
+                .ToListAsync();
+
+            var terminPredmeti = new Dictionary<int, string>();
+            foreach (var t in dostupniTermini)
+            {
+                if (t.idPredmeta.HasValue)
+                {
+                    var p = await _context.Predmet.FindAsync(t.idPredmeta.Value);
+                    terminPredmeti[t.id] = p?.naziv ?? "—";
+                }
+            }
+            ViewBag.TerminPredmeti = terminPredmeti;
+
+
+            var model = new TutorProfilViewModel
+            {
+                Tutor = tutor,
+                Predmeti = predmeti,
+                Recenzije = recenzijeViewModel,
+                DostupniTermini = dostupniTermini,
+                ProsjecnaOcjena = stvarnaProsjecna,
+                UkupnoRecenzija = recenzijeRaw.Count
+            };
+
+            return View(model);
+        }
+
         [Authorize]
         [HttpPost]
         [ValidateAntiForgeryToken]
