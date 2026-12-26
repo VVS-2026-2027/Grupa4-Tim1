@@ -133,8 +133,8 @@ V -> obradi termine -> filtriraj transakcije -> izračunaj mjesečnu zaradu -> i
 
 | Faza / Tehnika tuninga | Git Commit Hash | Opis izmjene (1 rečenica) | Vrijeme izvršavanja ($\mu s$ / $ms$) | Alocirana memorija (B / KB) | McCabe ($V(G)$) | Indeks održavanja (MI) |
 | :--- | :---: | :--- | :---: | :---: | :---: | :---: |
-| **0. Baseline (prije tuninga)** | `[hash]` | Početno stanje metode | `[1.091 ms]` | `[556.5 KB]` | `[18]` | `[41]` |
-| **1. [Naziv tehnike 1]** | `[hash]` | `[šta je urađeno]` | `[vrijeme]` | `[memorija]` | `[broj]` | `[broj]` |
+| **0. Baseline (prije tuninga)** | `[faf4f0e]` | Početno stanje metode | `[1.091 ms]` | `[556.5 KB]` | `[18]` | `[41]` |
+| **1. [Naziv tehnike 1]** | `[hash]` | `[Grupno učitani predmeti i studenti, pa unutar petlje rječnici što smanjuje broj upita ka bazi.]` | `[0.734 ms]` | `[320 KB]` | `[18]` | `[37]` |
 | **2. [Naziv tehnike 2]** | `[hash]` | `[šta je urađeno]` | `[vrijeme]` | `[memorija]` | `[broj]` | `[broj]` |
 | **3. [Naziv tehnike 3]** | `[hash]` | `[šta je urađeno]` | `[vrijeme]` | `[memorija]` | `[broj]` | `[broj]` |
 

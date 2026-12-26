@@ -100,6 +100,93 @@ namespace Earn_Learn.Controllers
 
             return View(model);
         }
+        public async Task<IActionResult> Dashboard1()
+        {
+            var user = await _userManager.GetUserAsync(User);
+            if (user == null || user.Uloga != Uloga.Tutor)
+                return RedirectToAction("Index", "Home");
+
+            if (user.VerifikovanTutor != true)
+                return View("VerifikacijaNaCekanju");
+
+            var termini = await _context.Termin
+                .Where(t => t.idTutora == user.Id && t.datumIVrijeme >= DateTime.Now)
+                .OrderBy(t => t.datumIVrijeme)
+                .Take(10)
+                .ToListAsync();
+
+            var predmetIds = termini.Where(t => t.idPredmeta.HasValue)
+                .Select(t => t.idPredmeta!.Value).Distinct().ToList();
+            var studentIds = termini.Where(t => !string.IsNullOrEmpty(t.idStudenta))
+                .Select(t => t.idStudenta).Distinct().ToList();
+            var predmeti = await _context.Predmet
+                .Where(p => predmetIds.Contains(p.id)).ToDictionaryAsync(p => p.id);
+            var studenti = await _context.Users
+                .Where(u => studentIds.Contains(u.Id)).ToDictionaryAsync(u => u.Id);
+
+            var nadolazaciDetalji = new List<TerminDetaljiViewModel>(termini.Count);
+            foreach (var t in termini)
+            {
+                Predmet? predmet = null;
+                Korisnik? student = null;
+                if (t.idPredmeta.HasValue)
+                    predmeti.TryGetValue(t.idPredmeta.Value, out predmet);
+                if (!string.IsNullOrEmpty(t.idStudenta))
+                    studenti.TryGetValue(t.idStudenta, out student);
+
+                nadolazaciDetalji.Add(new TerminDetaljiViewModel
+                {
+                    Termin = t,
+                    ImePredmeta = predmet?.naziv,
+                    ImeStudenta = student != null ? $"{student.Ime} {student.Prezime}" : null
+                });
+            }
+
+            var godinaSada = DateTime.Now.Year;
+            var transakcijeGodina = await _context.Transakcija
+                .Where(t => t.idTutora == user.Id
+                         && t.statusPlacanja == StatusPlacanja.Uspjesno
+                         && t.iznos > 0
+                         && t.datumUplate.Year == godinaSada)
+                .ToListAsync();
+
+            var zaradaPoMjesecima = Enumerable.Range(1, 12)
+                .Select(m => transakcijeGodina
+                    .Where(t => t.datumUplate.Month == m)
+                    .Sum(t => t.iznos))
+                .ToList();
+
+            var mjesecSada = DateTime.Now.Month;
+            var zaradaOvajMjesec = zaradaPoMjesecima[mjesecSada - 1];
+            var zaradaOvaGodina = zaradaPoMjesecima.Sum();
+
+            ViewBag.ZaradaPoMjesecima = System.Text.Json.JsonSerializer.Serialize(zaradaPoMjesecima);
+            ViewBag.ZaradaOvajMjesec = zaradaOvajMjesec;
+            ViewBag.ZaradaOvaGodina = zaradaOvaGodina;
+            ViewBag.Godina = godinaSada;
+
+            if (user.Uloga == Uloga.Tutor)
+            {
+                ViewBag.CijenaPoSatu = user.CijenaPoSatu ?? 0;
+                ViewBag.ProsjecnaOcjena = user.ProsjecnaOcjena ?? 0;
+            }
+
+            var sviPredmeti = await _context.Predmet
+                .OrderBy(p => p.naziv)
+                .ToListAsync();
+
+            var model = new TutorDashboardViewModel
+            {
+                Ime = user.Ime,
+                BrojCasova = user.BrojOdrzanihCasova ?? 0,
+                ProsjecnaOcjena = user.ProsjecnaOcjena ?? 0,
+                Balans = user.StanjeRacuna,
+                NadolazaciTermini = nadolazaciDetalji
+            };
+
+            return View(model);
+        }
+
 
         [Authorize]
         public async Task<IActionResult> StudentDashboard()
