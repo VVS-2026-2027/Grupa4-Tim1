@@ -136,11 +136,11 @@ V -> obradi termine -> filtriraj transakcije -> izračunaj mjesečnu zaradu -> i
 | **0. Baseline (prije tuninga)** | `[faf4f0e]` | Početno stanje metode | `[1.091 ms]` | `[556.5 KB]` | `[18]` | `[41]` |
 | **1. [Minimiziranje rada unutar petlje]** | `[da723bf]` | `[Grupno učitani predmeti i studenti, pa unutar petlje rječnici što smanjuje broj upita ka bazi.]` | `[0.734 ms]` | `[320 KB]` | `[18]` | `[37]` |
 | **2. [Jamming (spajanje, fuzija)]** | `[09ee5bd]` | `[Sabirane transakcije jednim prolaskom.]` | `[0.731 ms]` | `[318.69 KB]` | `[19]` | `[38]` |
-| **3. [Eliminacija dijelova izraza]** | `[hash]` | `[Uklonjen je nekorišteni upit za sve predmete i ponovljena provjera uloge.]` | `[0.651 ms]` | `[225 KB]` | `[18]` | `[38]` |
+| **3. [Eliminacija dijelova izraza]** | `[367091d]` | `[Uklonjen je nekorišteni upit za sve predmete i ponovljena provjera uloge.]` | `[0.651 ms]` | `[225 KB]` | `[18]` | `[38]` |
 
 ### 3.2. Diskusija (Performanse vs. Kvalitet koda)
- **Git commit hash sa implementiranim promjenama:** `[unijeti hash]`
- **Kratka analiza (maksimalno 4 rečenice):** `[Prokomentarisati utjecaj tuninga na brzinu/memoriju i objasniti zašto je došlo do promjene McCabe metrike i Indeksa održavanja.]`
+ **Git commit hash sa implementiranim promjenama:** `[367091d]`
+ **Kratka analiza (maksimalno 4 rečenice):** `[McCabe metriku se uvećala u Dashboard2(), jer je dodana petlja za obradu transakcija, a opet je vraćena u prvobitno stanje kada se u Dashboard3() uklonilla suvišna provjera uloge. Indeks održavanja je pao za 4 jer da bi se ubrzalo izvršavanje kod je morao biti nešto kompleksniji. da bi se na nečemu dobilo, negdje se mora i izgubiti, a u ovom slučaju 40%-tno ubrzanje izvršavanja i 60%-tno smjanjenje alocirane memorije je vrijedno gubitka MI-a za 4. ]`
 
 ---
 
