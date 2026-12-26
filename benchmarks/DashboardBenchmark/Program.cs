@@ -64,7 +64,7 @@ public class DashboardBaselineBenchmark
     }
 
     [BenchmarkDotNet.Attributes.Benchmark]
-    public Task<IActionResult> Dashboard2() => _controller.Dashboard2();
+    public Task<IActionResult> Dashboard3() => _controller.Dashboard3();
 
     [BenchmarkDotNet.Attributes.GlobalCleanup]
     public void Zavrsi() => _fixture.Dispose();

@@ -135,8 +135,8 @@ V -> obradi termine -> filtriraj transakcije -> izračunaj mjesečnu zaradu -> i
 | :--- | :---: | :--- | :---: | :---: | :---: | :---: |
 | **0. Baseline (prije tuninga)** | `[faf4f0e]` | Početno stanje metode | `[1.091 ms]` | `[556.5 KB]` | `[18]` | `[41]` |
 | **1. [Minimiziranje rada unutar petlje]** | `[da723bf]` | `[Grupno učitani predmeti i studenti, pa unutar petlje rječnici što smanjuje broj upita ka bazi.]` | `[0.734 ms]` | `[320 KB]` | `[18]` | `[37]` |
-| **2. [Jamming (spajanje, fuzija)]** | `[]` | `[Sabirane transakcije jednim prolaskom.]` | `[0.731 ms]` | `[318.69 KB]` | `[37]` | `[19]` |
-| **3. [Naziv tehnike 3]** | `[hash]` | `[šta je urađeno]` | `[vrijeme]` | `[memorija]` | `[broj]` | `[broj]` |
+| **2. [Jamming (spajanje, fuzija)]** | `[09ee5bd]` | `[Sabirane transakcije jednim prolaskom.]` | `[0.731 ms]` | `[318.69 KB]` | `[19]` | `[38]` |
+| **3. [Eliminacija dijelova izraza]** | `[hash]` | `[Uklonjen je nekorišteni upit za sve predmete i ponovljena provjera uloge.]` | `[0.651 ms]` | `[225 KB]` | `[18]` | `[38]` |
 
 ### 3.2. Diskusija (Performanse vs. Kvalitet koda)
  **Git commit hash sa implementiranim promjenama:** `[unijeti hash]`
