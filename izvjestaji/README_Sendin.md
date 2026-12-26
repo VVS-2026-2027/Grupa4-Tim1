@@ -29,9 +29,9 @@ U slučaju da je kompleksnost odabrane metode manja od 7, potrebno je proširiti
 
 ### 1.2. Kontrolni graf i IDE Code Metrics
 * **Rukom nacrtan kontrolni graf (CFG):** 
-  ![](/dodatak_izvjestaju/Sendin_Pasovic/ciklKomp.jpg)
+  ![](../dodatak_izvjestaju/Sendin_Pasovic/ciklKomp.jpg)
 * **Screenshot IDE Code Metrics alata:**
-  ![](/dodatak_izvjestaju/Sendin_Pasovic/scrCodeMetrics.png)
+  ![](../dodatak_izvjestaju/Sendin_Pasovic/scrCodeMetrics.png)
 * **Raspisane putanje u kontrolom grafu:** *(Iz nacrtanog kontrolnog grafa raspisati sve moguće putanje izvršenja koda na osnovu kojih će u nastavku biti kreirani testni slučajevi)* 
  1. Putanje prijave i verifikacije
 
@@ -97,42 +97,43 @@ V -> obradi termine -> filtriraj transakcije -> izračunaj mjesečnu zaradu -> i
 
 ## 2. White-box testiranje
 
- **Git commit hash sa implementiranim testovima:** `[unijeti hash]`
+ **Git commit hash sa implementiranim testovima:** `[a960f5d]`
 
 ### 2.1. Primijenjene tehnike i pokrivenost (Code Coverage)
 
 | Tehnika testiranja | Primjenjiva? (Da/Ne) | Obrazloženje (ako nije primjenjiva) |Naziv unit test metoda u kodu |
 | :--- | :---: | :--- | :---: |
-| **Statement coverage** | `[Da/Ne]` | `[npr. /]` |  |
-| **Branch (Decision) coverage** | `[Da/Ne]` | `[npr. /]` |  |
-| **Condition coverage** | `[Da/Ne]` | `[npr. Nema složenih uslova ili primijenjeno]` | |
-| **MCDC coverage** | `[Da/Ne]` | `[npr. Nema složenih uslova ili primijenjeno]` | |
-| **Loop coverage** | `[Da/Ne]` | `[npr. Nema petlji]` | |
-| **Data flow coverage** | `[Da/Ne]` | `[npr. Nema složenih uslova ili primijenjeno]` | |
-| **Path coverage** | `[Da/Ne]` | `[npr. Beskonačan broj puteva zbog petlje]` |  |
+| **Statement coverage** | `[Da]` | `[npr. /]` | Dashboard_BezTerminaITransakcija_VracaNulteIznose() |
+| **Branch (Decision) coverage** | `[Da]` | `[npr. /]` | Dashboard_NemaKorisnika_VracaHome() |
+| **Condition coverage** | `[Da]` | `[npr. Nema složenih uslova ili primijenjeno]` | Dashboard_Student_VracaHome() |
+| **MCDC coverage** | `[Da]` | `[npr. Nema složenih uslova ili primijenjeno]` | Dashboard_FilterTermina_ProvjeravaObaUslova() |
+| **Loop coverage** | `[Da]` | `[npr. Nema petlji]` | Dashboard_BezTerminaITransakcija_VracaNulteIznose()|
+| **Data flow coverage** | `[Da]` | `[npr. Nema složenih uslova ili primijenjeno]` | Dashboard_JedanTermin_PopunjavaDetalje() |
+| **Path coverage** | `[Ne]` | `[Primjenjena djelimično kroz dosadašnje testove, ali ne u cjelosti zbog petlje i više grananja koje skupa stvaraju veliki broj kombinacija]` | - |
 
 ### 2.2. Dizajnirani testni slučajevi (Pregled)
 
 | ID testa | Naziv unit test metode u kodu | Ulazni parametri | Očekivani izlaz / ponašanje | Koju granu / putanju pokriva (čvorovi sa CFG-a) |
 | :--- | :--- | :--- | :--- | :--- |
-| **TC-01** | `NazivTesta_1` | `[ulaz]` | `[izlaz]` | `[npr. 1 -> 2 -> 4 -> 8]` |
-| **TC-02** | `NazivTesta_2` | `[ulaz]` | `[izlaz]` | `[npr. 1 -> 2 -> 3 -> 5 -> 8]` |
-| **TC-03** | `[...]` | `[...]` | `[...]` | `[...]` |
+| **TC-01** | `Dashboard_NemaKorisnika_VracaHome()` | `[-]` | `[Index]` | `[1 -> 2 -> 3]` |
+| **TC-02** | `Dashboard_Student_VracaHome()` | `[-]` | `[Index]` | `[1 -> 2 -> 4 -> 3]` |
+| **TC-03** | `Dashboard_VerifikacijaNijeTrue_VracaCekanje()` | `[false]` | `[VerifikacijaNaCekanju]` | `[1 -> 2 -> 4 -> 5 -> 6]` |
 
 ### 2.3. Dokaz izvršavanja i pokrivenosti
  **Screenshot Test Runner-a i Code Coverage alata:**
-  `(slika)`
+  ![](../dodatak_izvjestaju/Sendin_Pasovic/tests.png)
+  ![](../dodatak_izvjestaju/Sendin_Pasovic/codeCoverage.png)
 
 ## 3. Code Tuning (Optimizacija performansi)
 
- **Alat korišten za mjerenje:** `[npr. BenchmarkDotNet / Stopwatch (navesti broj iteracija)]`
+ **Alat korišten za mjerenje:** `[BenchmarkDotNet]`
 
 
 ### 3.1. Pregled primijenjenih tehnika i rezultata mjerenja
 
 | Faza / Tehnika tuninga | Git Commit Hash | Opis izmjene (1 rečenica) | Vrijeme izvršavanja ($\mu s$ / $ms$) | Alocirana memorija (B / KB) | McCabe ($V(G)$) | Indeks održavanja (MI) |
 | :--- | :---: | :--- | :---: | :---: | :---: | :---: |
-| **0. Baseline (prije tuninga)** | `[hash]` | Početno stanje metode | `[vrijeme]` | `[memorija]` | `[broj]` | `[broj]` |
+| **0. Baseline (prije tuninga)** | `[hash]` | Početno stanje metode | `[1.091 ms]` | `[556.5 KB]` | `[18]` | `[41]` |
 | **1. [Naziv tehnike 1]** | `[hash]` | `[šta je urađeno]` | `[vrijeme]` | `[memorija]` | `[broj]` | `[broj]` |
 | **2. [Naziv tehnike 2]** | `[hash]` | `[šta je urađeno]` | `[vrijeme]` | `[memorija]` | `[broj]` | `[broj]` |
 | **3. [Naziv tehnike 3]** | `[hash]` | `[šta je urađeno]` | `[vrijeme]` | `[memorija]` | `[broj]` | `[broj]` |

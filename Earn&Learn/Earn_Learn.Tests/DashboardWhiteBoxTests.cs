@@ -7,7 +7,7 @@ using Task21Tests.Infrastructure;
 namespace Task21Tests.Controllers;
 
 [TestClass]
-public sealed class DashboardWhiteBoxTests
+public class DashboardWhiteBoxTests
 {
     private TestFixtureTask21 _fx = null!;
 
