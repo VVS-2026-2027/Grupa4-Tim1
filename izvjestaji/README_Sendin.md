@@ -153,7 +153,7 @@ V -> obradi termine -> filtriraj transakcije -> izračunaj mjesečnu zaradu -> i
 
 ## 4. Refaktoring
 
- **Finalni Git commit hash (nakon refaktoringa):** `[unijeti hash]`
+ **Finalni Git commit hash (nakon refaktoringa):** `[b5703f0]`
 
 ### 4.1. Pregled refaktoring koraka po checklisti
 
