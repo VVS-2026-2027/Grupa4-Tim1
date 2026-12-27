@@ -118,6 +118,13 @@ V -> obradi termine -> filtriraj transakcije -> izračunaj mjesečnu zaradu -> i
 | **TC-01** | `Dashboard_NemaKorisnika_VracaHome()` | `[-]` | `[Index]` | `[1 -> 2 -> 3]` |
 | **TC-02** | `Dashboard_Student_VracaHome()` | `[-]` | `[Index]` | `[1 -> 2 -> 4 -> 3]` |
 | **TC-03** | `Dashboard_VerifikacijaNijeTrue_VracaCekanje()` | `[false]` | `[VerifikacijaNaCekanju]` | `[1 -> 2 -> 4 -> 5 -> 6]` |
+| **TC-04** | `Dashboard_BezTerminaITransakcija_VracaNulteIznose()` | `[Verifikovan tutor, bez termina i transakcija]` | `[Prazna lista termina i zarada 0]` | `[1 -> 2 -> 4 -> 5 -> 7 -> 8 -> 21 -> 22]` |
+| **TC-05** | `Dashboard_JedanTermin_PopunjavaDetalje()` | `[Različite kombinacije ID-a predmeta i studenta]` | `[Popunjeni dostupni podaci, ostali su null]` | `[8 -> 9 -> 10/11 -> 12 -> 13/14 -> 15 -> 16/17 -> 18 -> 19/20 -> 8]` |
+| **TC-06** | `Dashboard_ViseTermina_ObradjujeNajviseDeset()` | 11 termina | `[Prikazuje se 10 najranijih termina]` | `[7 -> 8 -> 9 ... -> 8 -> 21]` |
+| **TC-07** | `Dashboard_FilterTermina_ProvjeravaObaUslova()` | `[Odgovarajući/neodgovarajući tutor, budući/prošli termin]` | `[Uključuju se samo odgovarajući budući termini]` | `[7 -> 8]` |
+| **TC-08** | `Dashboard_FilterTransakcija_ProvjeravaSvakiUslov()` | `[Različite kombinacije tutora, statusa, iznosa i godine]` | `[U zaradu ulaze samo transakcije koje ispunjavaju sva četiri uslova]` | `[21 -> 22]` |
+| **TC-09** | `Dashboard_ViseUplata_ObracunavaMjesecnuIGodisnjuZaradu()` | `[Uplate 10, 15 i 30, jedna neuspješna uplata 100]` | `[Mjesečna zarada 25, godišnja 55]` | `[21 -> 22]` |
+| **TC-10** | `Dashboard_NullableVrijednosti_PostavljaVrijednostiIliNulu()` | `[Cijena, ocjena i broj časova imaju vrijednost ili null]` | `[Koriste se postojeće vrijednosti ili 0]` | `[23 -> 24 -> 25/26 -> 27 -> 28/29 -> 30 -> 31 -> 32/33 -> 34 -> 35/36 -> 37]` |
 
 ### 2.3. Dokaz izvršavanja i pokrivenosti
  **Screenshot Test Runner-a i Code Coverage alata:**
@@ -152,20 +159,22 @@ V -> obradi termine -> filtriraj transakcije -> izračunaj mjesečnu zaradu -> i
 
 | Redni br. | Naziv refaktoring tehnike | Stavka iz checkliste (Predavanje 8-1) | Kratki opis promjene u kodu |
 | :---: | :--- | :--- | :--- |
-| **1.** | `[npr. Extract Method]` | `[npr. Stavka 4 - Preduga metoda]` | `[Izdvojen blok za validaciju u zasebnu metodu]` |
-| **2.** | `[npr. Replace Magic Number]` | `[npr. Stavka 12 - Magični brojevi]` | `[Uvedene konstante za koeficijente]` |
-| **3.** | `[...]` | `[...]` | `[...]` |
+| **1.** | `[Extract Method]` | `[Extract a routine ]` | `[Izdvojeno računanje zarade po mjesecima u zasebnu metodu]` |
+| **2.** | `[Extract Method]` | `[Extract a routine]` | `[Dohvat i obrada termina izdvojeni su u privatnu metodu]` |
+| **3.** | `[Replace Magic Number with Symbolic Constant]` | `[Replace a magic number with a named constant]` | `[Postavljena konstanta BrojMjeseciUGodini]` |
+| **4.** | `[Extract Method]` | `[Extract a routine ]` | `[	Dohvat i filtriranje uspješnih transakcija izdvojeni su u metodu UcitajUspjesneTransakcije()]` |
+
 
 ### 4.2. Poređenje metrika (Poslije tuninga vs. Poslije refaktoringa)
 
 | Metrika (Code Metrics) | Poslije Code Tuninga (Faza 3) | Poslije Refaktoringa (Faza 4) | Promjena ($\Delta$) |
 | :--- | :---: | :---: | :---: |
-| **Ciklomatska kompleksnost ($V(G)$)** | `[broj]` | `[broj]` | `[npr. -4]` |
-| **Broj linija koda (LOC)** | `[broj]` | `[broj]` | `[npr. -12]` |
-| **Indeks održavanja (MI)** | `[broj]` | `[broj]` | `[npr. +15]` |
+| **Ciklomatska kompleksnost ($V(G)$)** | `[18]` | `[8]` | `[-10]` |
+| **Broj linija koda (LOC)** | `[78]` | `[40]` | `[-38]` |
+| **Indeks održavanja (MI)** | `[38]` | `[50]` | `[+12]` |
 
  **Screenshot finalnog stanja Code Metrics alata:**
-  `(slika)`
+  ![](../dodatak_izvjestaju/Sendin_Pasovic/codeMetricsFINA.png)
 
 ### 4.3. Zaključak o refaktoringu
- **Kratka analiza (maksimalno 3 rečenice):** `[Kako je refaktoring utjecao na čitljivost i metrike?]`
+ **Kratka analiza (maksimalno 3 rečenice):** `[U ovom provedenom refaktoringu najviše je utjecano na čitljivost koda ove metode što se pokazalo na smanjenju linija koda za 48%, što se postiglo izdvajanjem logike u posebne kratke pomoćne metode. Ciklomatska kompleksnost je smanjena za skoro 45%, jer se većina petlji i grananja prebacila u pomoćne metode što na kraju daje veći MI, tj. lakše održavanje metode.]`
